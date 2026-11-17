@@ -1,11 +1,11 @@
 {
- "version": "5.3.0",
+ "version": "5.4.0",
  "nativeVersion": 5,
  "files": [
   {
-   "file_name": "assets/AnglersLedger-Dce_W5Og.js",
-   "file_hash": "1ab3f377e1d0a364cfebe952d94b9821bbb4b4fc6b2a1485d8523066d5154cd1",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/1ab3f377e1d0a364cfebe952d94b9821bbb4b4fc6b2a1485d8523066d5154cd1.js",
+   "file_name": "assets/AnglersLedger-B94EbnY-.js",
+   "file_hash": "388b9e55909a1452cf8878916c0a0964fe649b9e705dda444bd551dc0c688449",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/388b9e55909a1452cf8878916c0a0964fe649b9e705dda444bd551dc0c688449.js",
    "file_size": 11538
   },
   {
@@ -15,16 +15,16 @@
    "file_size": 11618
   },
   {
+   "file_name": "assets/ArmWrestlingGame-BMDBPf1k.js",
+   "file_hash": "169b57205d086cc8cccc8cea3e1cecf674d898ca89989f475cf0aadead088f06",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/169b57205d086cc8cccc8cea3e1cecf674d898ca89989f475cf0aadead088f06.js",
+   "file_size": 23349
+  },
+  {
    "file_name": "assets/ArmWrestlingGame-CZsQUlak.css",
    "file_hash": "50a0b78d833d28b74eeea20f52e0d75be15da9a1dcbd1b1586cb681de4f5f3ab",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/50a0b78d833d28b74eeea20f52e0d75be15da9a1dcbd1b1586cb681de4f5f3ab.css",
    "file_size": 15423
-  },
-  {
-   "file_name": "assets/ArmWrestlingGame-vwDW2V_a.js",
-   "file_hash": "5d0be9e19c50d6d56815629abd7561ba7ee92023511859f7b28deacf0a50143e",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/5d0be9e19c50d6d56815629abd7561ba7ee92023511859f7b28deacf0a50143e.js",
-   "file_size": 23349
   },
   {
    "file_name": "assets/ArmWrestlingUpgrades-B7eHCL-N.css",
@@ -33,27 +33,27 @@
    "file_size": 2786
   },
   {
-   "file_name": "assets/ArmWrestlingUpgrades-C5U5buL9.js",
-   "file_hash": "53cb46b8322689af9eafc8b3e99cdc340ba61500495d29e60b0d454d3faac125",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/53cb46b8322689af9eafc8b3e99cdc340ba61500495d29e60b0d454d3faac125.js",
+   "file_name": "assets/ArmWrestlingUpgrades-DCL2xUBV.js",
+   "file_hash": "ae656766a502b8c896eab3c5620587f4145bab438700bc2575c4c9f5a78e81ce",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/ae656766a502b8c896eab3c5620587f4145bab438700bc2575c4c9f5a78e81ce.js",
    "file_size": 2976
   },
   {
-   "file_name": "assets/BitmapFont-BTbBKB7i.js",
-   "file_hash": "b7b89e7d76a82cf1fa1b6a819835445f7445bf657aa6f0839ae9b81e4f15a341",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/b7b89e7d76a82cf1fa1b6a819835445f7445bf657aa6f0839ae9b81e4f15a341.js",
+   "file_name": "assets/BitmapFont-DXBSaZsL.js",
+   "file_hash": "4123d04147a8ba330c78b2589e4e7b217496f5074281432955003a491c332291",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/4123d04147a8ba330c78b2589e4e7b217496f5074281432955003a491c332291.js",
    "file_size": 12055
   },
   {
-   "file_name": "assets/BufferResource-C-kyl6tu.js",
-   "file_hash": "32e47b1fb96f5f28fa3c8f823da0e068e398c92cda32ad24aa46022779fd6724",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/32e47b1fb96f5f28fa3c8f823da0e068e398c92cda32ad24aa46022779fd6724.js",
+   "file_name": "assets/BufferResource-CHoG3xFt.js",
+   "file_hash": "bf493e52afdb7649b2c93dda661f5a5dcb78471e5d9ba1e4f8cd81cfa9c74ad4",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/bf493e52afdb7649b2c93dda661f5a5dcb78471e5d9ba1e4f8cd81cfa9c74ad4.js",
    "file_size": 10619
   },
   {
-   "file_name": "assets/CanvasRenderer-DoXo_Ku7.js",
-   "file_hash": "542a75c5311df7edc9182fded327ff43e66f24ecdd021ea26be1138675394b82",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/542a75c5311df7edc9182fded327ff43e66f24ecdd021ea26be1138675394b82.js",
+   "file_name": "assets/CanvasRenderer-DubUntqW.js",
+   "file_hash": "5f34adc79238ec5b2c59957c959a29da36fb80715e401a822a2b0d15d8a566df",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/5f34adc79238ec5b2c59957c959a29da36fb80715e401a822a2b0d15d8a566df.js",
    "file_size": 22657
   },
   {
@@ -69,9 +69,9 @@
    "file_size": 62692
   },
   {
-   "file_name": "assets/CoinTossGame-CU6UDaAA.js",
-   "file_hash": "255326a7dda973cffc0a4124461e9a9bcf431de23d67f056b79609ce6afce493",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/255326a7dda973cffc0a4124461e9a9bcf431de23d67f056b79609ce6afce493.js",
+   "file_name": "assets/CoinTossGame-BZBC4Hgf.js",
+   "file_hash": "b8a87689fe68320777a18710f14db330e07a29f49048817f9fa8d1060eb7da68",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/b8a87689fe68320777a18710f14db330e07a29f49048817f9fa8d1060eb7da68.js",
    "file_size": 23602
   },
   {
@@ -81,16 +81,16 @@
    "file_size": 23300
   },
   {
-   "file_name": "assets/CoinTossUpgrades-BiRD9uu2.js",
-   "file_hash": "efeb639736b29e989507f531d53620a2714cecdf561cd8f1012285cfccc214b5",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/efeb639736b29e989507f531d53620a2714cecdf561cd8f1012285cfccc214b5.js",
-   "file_size": 12138
-  },
-  {
    "file_name": "assets/CoinTossUpgrades-BtXXTnoV.css",
    "file_hash": "9312c00204b9ff7eacc8d3d3471a3871275639ef52e049d2533d7a18e7cd419f",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/9312c00204b9ff7eacc8d3d3471a3871275639ef52e049d2533d7a18e7cd419f.css",
    "file_size": 2948
+  },
+  {
+   "file_name": "assets/CoinTossUpgrades-bJuYW99R.js",
+   "file_hash": "8f37b24aa25de88dbcb83e304c13103819b1fc9e95477e980be2c6aaad3c1bd0",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/8f37b24aa25de88dbcb83e304c13103819b1fc9e95477e980be2c6aaad3c1bd0.js",
+   "file_size": 12138
   },
   {
    "file_name": "assets/FishingGame-D3-veyst.css",
@@ -99,9 +99,9 @@
    "file_size": 14641
   },
   {
-   "file_name": "assets/FishingGame-DuasED-D.js",
-   "file_hash": "3f630911f075af3a4e25aff9b92d891075eb6fb679a22bcb9d8be07238f55775",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/3f630911f075af3a4e25aff9b92d891075eb6fb679a22bcb9d8be07238f55775.js",
+   "file_name": "assets/FishingGame-D4bNbZMW.js",
+   "file_hash": "7fb13e335ba27b2ace096489301a140629ec5b4d7dd590bcafd9e21b1e7961bd",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/7fb13e335ba27b2ace096489301a140629ec5b4d7dd590bcafd9e21b1e7961bd.js",
    "file_size": 41366
   },
   {
@@ -111,9 +111,9 @@
    "file_size": 4796
   },
   {
-   "file_name": "assets/FishingTackleBox-VtZAqLfR.js",
-   "file_hash": "c23679ecde5e47c208b2b25611e4b78fa44521f62bfafa5633697dec5a69f251",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/c23679ecde5e47c208b2b25611e4b78fa44521f62bfafa5633697dec5a69f251.js",
+   "file_name": "assets/FishingTackleBox-BmI_AwAM.js",
+   "file_hash": "52f7100b0520638d9dc05feb28480781baca776434177637877bca66b96163df",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/52f7100b0520638d9dc05feb28480781baca776434177637877bca66b96163df.js",
    "file_size": 7121
   },
   {
@@ -123,9 +123,9 @@
    "file_size": 525
   },
   {
-   "file_name": "assets/GameHelpButton-DIlVIVxd.js",
-   "file_hash": "88344c321c3cf50210ac722f9e022b5b968cf22bc0cfba17d34ea71405fe9415",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/88344c321c3cf50210ac722f9e022b5b968cf22bc0cfba17d34ea71405fe9415.js",
+   "file_name": "assets/GameHelpButton-DCee6Ptn.js",
+   "file_hash": "0e9b7815a9cf51ea58233a4d4bbbf958031ca5b9155e2ce0564768cc77188826",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/0e9b7815a9cf51ea58233a4d4bbbf958031ca5b9155e2ce0564768cc77188826.js",
    "file_size": 458
   },
   {
@@ -135,21 +135,21 @@
    "file_size": 276932
   },
   {
-   "file_name": "assets/RenderTargetSystem-M2UFSEiL.js",
-   "file_hash": "d1636e3c4989fd5a74ca3855ba9dc6f48632200eb0f0cb11167d157f7403c8f6",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/d1636e3c4989fd5a74ca3855ba9dc6f48632200eb0f0cb11167d157f7403c8f6.js",
+   "file_name": "assets/RenderTargetSystem-DSzsLzAG.js",
+   "file_hash": "7b6e3ee147d9ad9e74d3c58b6c01763b0cd729cacdf5ea51d86ade603393c5a5",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/7b6e3ee147d9ad9e74d3c58b6c01763b0cd729cacdf5ea51d86ade603393c5a5.js",
    "file_size": 45597
   },
   {
-   "file_name": "assets/WebGLRenderer-DpCWHxeA.js",
-   "file_hash": "27a71e8c2cbe52aaa50546797a0d5f69e519017e7659456cfb0c2528683a3ca8",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/27a71e8c2cbe52aaa50546797a0d5f69e519017e7659456cfb0c2528683a3ca8.js",
+   "file_name": "assets/WebGLRenderer-BKe1tyPw.js",
+   "file_hash": "ab1e8ecb0cbb82946cdd8a2393af12c42b98b99e9e1fa82ff55d7d95c909472c",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/ab1e8ecb0cbb82946cdd8a2393af12c42b98b99e9e1fa82ff55d7d95c909472c.js",
    "file_size": 68405
   },
   {
-   "file_name": "assets/WebGPURenderer-DyxVTyQm.js",
-   "file_hash": "2e83fd1f626fc3f6e94daeb5afb18ccbb28575dac4983271b183cac4a128fe07",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/2e83fd1f626fc3f6e94daeb5afb18ccbb28575dac4983271b183cac4a128fe07.js",
+   "file_name": "assets/WebGPURenderer-Dig_px50.js",
+   "file_hash": "9aba909d24283e34bec408f1c1aa2d56d78d7221ce51b48957714fbac120c707",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/9aba909d24283e34bec408f1c1aa2d56d78d7221ce51b48957714fbac120c707.js",
    "file_size": 38190
   },
   {
@@ -295,6 +295,42 @@
    "file_hash": "f5b78ca6efb3b8a6f6e2e9a28ef150031b743dd69d4ed88dc981aa8bcebbcdf0",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/f5b78ca6efb3b8a6f6e2e9a28ef150031b743dd69d4ed88dc981aa8bcebbcdf0.webp",
    "file_size": 8696
+  },
+  {
+   "file_name": "assets/amyas_merestone-gkcpbEOE.webp",
+   "file_hash": "84365092d467c7425afd0ac0959953dc5f15969fdeb297d97d78b49903f90db6",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/84365092d467c7425afd0ac0959953dc5f15969fdeb297d97d78b49903f90db6.webp",
+   "file_size": 3798
+  },
+  {
+   "file_name": "assets/amyas_merestone_activation-Cz7EocT4.webp",
+   "file_hash": "39f77c273cd593a9dd6d28042728a64f3ed20b256d272d4febdbdefb4f283ec4",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/39f77c273cd593a9dd6d28042728a64f3ed20b256d272d4febdbdefb4f283ec4.webp",
+   "file_size": 3198
+  },
+  {
+   "file_name": "assets/amyas_merestone_attack-BOqTQF7A.webp",
+   "file_hash": "96b206bc9c96591108170108b04af8a1429df6e1f6ec8e0d213eb77174ef04d4",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/96b206bc9c96591108170108b04af8a1429df6e1f6ec8e0d213eb77174ef04d4.webp",
+   "file_size": 28858
+  },
+  {
+   "file_name": "assets/amyas_merestone_attack-CPO71pjr.webp",
+   "file_hash": "fb4149bc494280a1693253cefc05038b8816ccbedbd2ab423a56f0b58f316d66",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/fb4149bc494280a1693253cefc05038b8816ccbedbd2ab423a56f0b58f316d66.webp",
+   "file_size": 3422
+  },
+  {
+   "file_name": "assets/amyas_merestone_hit-DqWWMfLt.webp",
+   "file_hash": "9d4a194dfa16577b26ae10fd0c553733cae2e879442d4e0a11624c26bf72a531",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/9d4a194dfa16577b26ae10fd0c553733cae2e879442d4e0a11624c26bf72a531.webp",
+   "file_size": 4304
+  },
+  {
+   "file_name": "assets/amyas_merestone_idle-PnIIqT6r.webp",
+   "file_hash": "f824bdebad81705393e5409894c2c097c1977960ec167004f48c41472afd5d14",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f824bdebad81705393e5409894c2c097c1977960ec167004f48c41472afd5d14.webp",
+   "file_size": 19158
   },
   {
    "file_name": "assets/amyas_merestone_portrait-DF-kz5b7.webp",
@@ -453,16 +489,16 @@
    "file_size": 49083
   },
   {
-   "file_name": "assets/aquarian_enforcer-CWTOtaz-.webp",
-   "file_hash": "28d46efa807fa998558774e3484f3ce78d69003bc1b0bab805faea3ea0658fe6",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/28d46efa807fa998558774e3484f3ce78d69003bc1b0bab805faea3ea0658fe6.webp",
-   "file_size": 11412
+   "file_name": "assets/aquarian_enforcer-Ll8HONxZ.webp",
+   "file_hash": "b969429abeec53b109b6736874c31f51cdec30e113f092b1e2a8f73d2d148bfe",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/b969429abeec53b109b6736874c31f51cdec30e113f092b1e2a8f73d2d148bfe.webp",
+   "file_size": 10964
   },
   {
-   "file_name": "assets/aquarian_enforcer_portrait-46KhRPMP.webp",
-   "file_hash": "2324e4086f3d37aff6950cfccf6ab4fbf3c94dba94c49c3a965e01515c35dfca",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/2324e4086f3d37aff6950cfccf6ab4fbf3c94dba94c49c3a965e01515c35dfca.webp",
-   "file_size": 4090
+   "file_name": "assets/aquarian_enforcer_portrait-BQ6eWTCs.webp",
+   "file_hash": "38489b1fa47d939ca0394d952a83edad7162c6b686d03697d7ed36eb2b3633c6",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/38489b1fa47d939ca0394d952a83edad7162c6b686d03697d7ed36eb2b3633c6.webp",
+   "file_size": 5680
   },
   {
    "file_name": "assets/aquarias-ykmEWEtU.webp",
@@ -1377,6 +1413,42 @@
    "file_size": 179520
   },
   {
+   "file_name": "assets/bramleigh_hog-Do3Rbl5B.webp",
+   "file_hash": "3db21de86fd79effd74f5907ff2cfa2fa4a6a1bc3387c9098730d19769e4f894",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/3db21de86fd79effd74f5907ff2cfa2fa4a6a1bc3387c9098730d19769e4f894.webp",
+   "file_size": 4744
+  },
+  {
+   "file_name": "assets/bramleigh_hog_activation-Ciu0JWnG.webp",
+   "file_hash": "be470eb70a1ca1fe82bd5f8be92ded4748b08b963de14aa6e99f781e6ee7d16c",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/be470eb70a1ca1fe82bd5f8be92ded4748b08b963de14aa6e99f781e6ee7d16c.webp",
+   "file_size": 4498
+  },
+  {
+   "file_name": "assets/bramleigh_hog_attack-C-zKDy-3.webp",
+   "file_hash": "f78e4551bfe2d0a56c46bae7c54bfe6d758e542e442e744c7bf20632ad81d10b",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f78e4551bfe2d0a56c46bae7c54bfe6d758e542e442e744c7bf20632ad81d10b.webp",
+   "file_size": 43634
+  },
+  {
+   "file_name": "assets/bramleigh_hog_attack-CI2x2RYL.webp",
+   "file_hash": "d2e437913599f16d51a5d4d4d599ae74e13d500b116f137076c6160f6186a81f",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/d2e437913599f16d51a5d4d4d599ae74e13d500b116f137076c6160f6186a81f.webp",
+   "file_size": 5764
+  },
+  {
+   "file_name": "assets/bramleigh_hog_hit-C-gSBBRT.webp",
+   "file_hash": "4af5d930ed13c30841023c3e9b99633afcaf36aa5720a4336864d0b154ed151e",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/4af5d930ed13c30841023c3e9b99633afcaf36aa5720a4336864d0b154ed151e.webp",
+   "file_size": 4208
+  },
+  {
+   "file_name": "assets/bramleigh_hog_idle-CSS8PP8F.webp",
+   "file_hash": "b2f6d0266d13196f52007d85c75faf213b82160f017612b22c7def50745e1f5c",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/b2f6d0266d13196f52007d85c75faf213b82160f017612b22c7def50745e1f5c.webp",
+   "file_size": 26008
+  },
+  {
    "file_name": "assets/bramleigh_hog_pen-B3tasVF_.avif",
    "file_hash": "0fa530fcec5706ef7bed98ac610d21cfbd9eff0b52bd1eaf8410dc1fccb88659",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/0fa530fcec5706ef7bed98ac610d21cfbd9eff0b52bd1eaf8410dc1fccb88659.avif",
@@ -1479,9 +1551,9 @@
    "file_size": 5212
   },
   {
-   "file_name": "assets/browserAll-BcL0ESrx.js",
-   "file_hash": "e6ffc0907048ef5dac20f80d3db42a6cc2fff97879e7b06895e3b1a37ec8eb37",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/e6ffc0907048ef5dac20f80d3db42a6cc2fff97879e7b06895e3b1a37ec8eb37.js",
+   "file_name": "assets/browserAll-52PMcWRY.js",
+   "file_hash": "31c768c20e74e39b275e0b964d730fe69b8ffa7b6473b36e5babc972e97c38ce",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/31c768c20e74e39b275e0b964d730fe69b8ffa7b6473b36e5babc972e97c38ce.js",
    "file_size": 41284
   },
   {
@@ -1512,6 +1584,12 @@
    "file_name": "assets/burn_tick-SjrNcYb9.mp3",
    "file_hash": "1a695d53f9296c0fc12f406b22e5a696391b06464626b4c8350664554a02d1ce",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.13.0-a/1a695d53f9296c0fc12f406b22e5a696391b06464626b4c8350664554a02d1ce.mp3",
+   "file_size": 7340
+  },
+  {
+   "file_name": "assets/burn_tick_2-CWVktVjw.mp3",
+   "file_hash": "4159691fcb16910416709d964d94ae664518e21a371d5d206c5eb4eb0abd80ec",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/4159691fcb16910416709d964d94ae664518e21a371d5d206c5eb4eb0abd80ec.mp3",
    "file_size": 7340
   },
   {
@@ -2613,6 +2691,18 @@
    "file_size": 15212
   },
   {
+   "file_name": "assets/corroded_sentinel_feral-DnpzzUHd.webp",
+   "file_hash": "c4932f5b8b57d832f197ecbf817ae217c6da5a5ada74c6b022d3074d055a2d41",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/c4932f5b8b57d832f197ecbf817ae217c6da5a5ada74c6b022d3074d055a2d41.webp",
+   "file_size": 14742
+  },
+  {
+   "file_name": "assets/corroded_sentinel_feral_portrait-P-jxfCHV.webp",
+   "file_hash": "92696b1a604674de9e54062941bddcd228b43cbfc3dc235595af0506f3ed7c2d",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/92696b1a604674de9e54062941bddcd228b43cbfc3dc235595af0506f3ed7c2d.webp",
+   "file_size": 5716
+  },
+  {
    "file_name": "assets/corroded_sentinel_portrait-C9nwyGA2.webp",
    "file_hash": "7c462637371c81f9ebf0ff1c48cb52699e24dddb15783a5ff4e46418a95e48ec",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/7c462637371c81f9ebf0ff1c48cb52699e24dddb15783a5ff4e46418a95e48ec.webp",
@@ -2655,16 +2745,16 @@
    "file_size": 4842
   },
   {
-   "file_name": "assets/cousin_simnel-BqG7TdeE.avif",
-   "file_hash": "3c7bcbd3e89a5ec02a3b31535d1f99c33cc6968aba57f61755aca19ff60ed21f",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/3c7bcbd3e89a5ec02a3b31535d1f99c33cc6968aba57f61755aca19ff60ed21f.avif",
-   "file_size": 145812
+   "file_name": "assets/cousin_simnel-CNe7kkzW.webp",
+   "file_hash": "52b7b8bc87aaa2710891262255e795400189c6fd44951c7b740133c55bf9997d",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/52b7b8bc87aaa2710891262255e795400189c6fd44951c7b740133c55bf9997d.webp",
+   "file_size": 7190
   },
   {
-   "file_name": "assets/cousin_simnel-DUJk55N6.webp",
-   "file_hash": "00dd78199384dfe54801d353ff436dcb5a90bf1d2fe21d966567c4f0bc935872",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/00dd78199384dfe54801d353ff436dcb5a90bf1d2fe21d966567c4f0bc935872.webp",
-   "file_size": 8958
+   "file_name": "assets/cousin_simnel-D5G6CA1g.avif",
+   "file_hash": "7ee969469d7e46af1e1088923644cb8041bdb384619c647f786cf666b2e144de",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/7ee969469d7e46af1e1088923644cb8041bdb384619c647f786cf666b2e144de.avif",
+   "file_size": 125191
   },
   {
    "file_name": "assets/cousin_simnel-Dmk8pugJ.avif",
@@ -2673,10 +2763,40 @@
    "file_size": 114741
   },
   {
-   "file_name": "assets/cousin_simnel_portrait-QGrlaZLe.webp",
-   "file_hash": "8c3463a152e560279eafe08510afb6fc9f9b5b5bcab831abf7c7743bb697ec7d",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/8c3463a152e560279eafe08510afb6fc9f9b5b5bcab831abf7c7743bb697ec7d.webp",
-   "file_size": 4920
+   "file_name": "assets/cousin_simnel_activation-CHMWOSd0.webp",
+   "file_hash": "584b893d6ebefb7f0ba9838280e9f475042a85c447252156e6e25e81ced14ad5",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/584b893d6ebefb7f0ba9838280e9f475042a85c447252156e6e25e81ced14ad5.webp",
+   "file_size": 3132
+  },
+  {
+   "file_name": "assets/cousin_simnel_attack-BsMAzZlN.webp",
+   "file_hash": "47cae23b07a569f9b59c9b86add966efb1d70c926ab7e98f79159946d8f77939",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/47cae23b07a569f9b59c9b86add966efb1d70c926ab7e98f79159946d8f77939.webp",
+   "file_size": 2574
+  },
+  {
+   "file_name": "assets/cousin_simnel_attack-kSiuMy8X.webp",
+   "file_hash": "a6bc46920ae0617c8637951504b16787b86ac04937dc8df4ed0f841dacd58a97",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/a6bc46920ae0617c8637951504b16787b86ac04937dc8df4ed0f841dacd58a97.webp",
+   "file_size": 24628
+  },
+  {
+   "file_name": "assets/cousin_simnel_hit-CkMhErY_.webp",
+   "file_hash": "af3dc023ff8b77a8a49bedad3396768dd70be250f113d9076d54067d5c58adb2",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/af3dc023ff8b77a8a49bedad3396768dd70be250f113d9076d54067d5c58adb2.webp",
+   "file_size": 3136
+  },
+  {
+   "file_name": "assets/cousin_simnel_idle-D1P-TENR.webp",
+   "file_hash": "1b3cb17f18e2db9bdd2ca71520b379ce11d1f7ae38249882d81163a673f5693d",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/1b3cb17f18e2db9bdd2ca71520b379ce11d1f7ae38249882d81163a673f5693d.webp",
+   "file_size": 15404
+  },
+  {
+   "file_name": "assets/cousin_simnel_portrait-DXjRlGBN.webp",
+   "file_hash": "3170c3be3a4c4b78cdf8e306154327f154fbd9ddd5912c5d52a8a0ccf97e5d82",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/3170c3be3a4c4b78cdf8e306154327f154fbd9ddd5912c5d52a8a0ccf97e5d82.webp",
+   "file_size": 4908
   },
   {
    "file_name": "assets/cov_lining_L1-CDJj3Fhi.png",
@@ -2931,40 +3051,70 @@
    "file_size": 5350
   },
   {
-   "file_name": "assets/currents_01-DtCSIAZE.avif",
-   "file_hash": "851e28010bf1de892583ff7bb072c8b03aabb0641f08528521f36a6eaf03fd54",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/851e28010bf1de892583ff7bb072c8b03aabb0641f08528521f36a6eaf03fd54.avif",
-   "file_size": 106893
+   "file_name": "assets/currents_01-4QzGWDM4.avif",
+   "file_hash": "da543d5da4da89342e7416221d6e102aa7342b119f1a3f1587c7b615b3eb8047",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/da543d5da4da89342e7416221d6e102aa7342b119f1a3f1587c7b615b3eb8047.avif",
+   "file_size": 75136
   },
   {
-   "file_name": "assets/currents_02-764vjkQ8.avif",
-   "file_hash": "2f056b7d4c817c0fa72a1ea775eb4d68e560f70a039889c772ec845b9499a0da",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/2f056b7d4c817c0fa72a1ea775eb4d68e560f70a039889c772ec845b9499a0da.avif",
-   "file_size": 77832
+   "file_name": "assets/currents_02-9xmoP-u2.avif",
+   "file_hash": "c61cc2460cb714cf51224fdd140e70512eb8bf58db4d5f503b9a50d4beecaaa6",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/c61cc2460cb714cf51224fdd140e70512eb8bf58db4d5f503b9a50d4beecaaa6.avif",
+   "file_size": 77658
   },
   {
-   "file_name": "assets/currents_03-DjRqm9WX.avif",
-   "file_hash": "c00e8e231f1b3d045cb1c905c63422a60be6c3ee3a7aa0ee4be83a4479b72b82",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/c00e8e231f1b3d045cb1c905c63422a60be6c3ee3a7aa0ee4be83a4479b72b82.avif",
-   "file_size": 131376
+   "file_name": "assets/currents_03-2_Fy1hy2.avif",
+   "file_hash": "f721e7a99658fc6ec59bc862828a642345bcfdba9a1a4fda03e86b78cc3177df",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f721e7a99658fc6ec59bc862828a642345bcfdba9a1a4fda03e86b78cc3177df.avif",
+   "file_size": 82870
   },
   {
-   "file_name": "assets/currents_04-C5BP1lqQ.avif",
-   "file_hash": "b66894d984100cd6b37c5accace1eba5360f74adc1fb86ce26c30a4cf363af1c",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/b66894d984100cd6b37c5accace1eba5360f74adc1fb86ce26c30a4cf363af1c.avif",
-   "file_size": 85674
+   "file_name": "assets/currents_04-CGGsApd8.avif",
+   "file_hash": "b0a27948b39749af5e760f581a67c384520458bf03145f6db656fdfd23e385b4",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/b0a27948b39749af5e760f581a67c384520458bf03145f6db656fdfd23e385b4.avif",
+   "file_size": 67911
   },
   {
-   "file_name": "assets/currents_05-CVCuN6Rw.avif",
-   "file_hash": "123f06d57ea251ee7d777468fd4626e849124d3ee6c60e5713c69f3cde6d8767",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/123f06d57ea251ee7d777468fd4626e849124d3ee6c60e5713c69f3cde6d8767.avif",
-   "file_size": 103445
+   "file_name": "assets/currents_05-RUIokgjh.avif",
+   "file_hash": "85d13cbd5d239e150c9bef6b6871c4bfb775d37217df5ee157c007c28b73b463",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/85d13cbd5d239e150c9bef6b6871c4bfb775d37217df5ee157c007c28b73b463.avif",
+   "file_size": 82084
   },
   {
-   "file_name": "assets/currents_06-B1Xe519o.avif",
-   "file_hash": "29845882bfe69edb8e07ef1da7f206e0a375355d21b4db04366361b2620c9053",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/29845882bfe69edb8e07ef1da7f206e0a375355d21b4db04366361b2620c9053.avif",
-   "file_size": 139065
+   "file_name": "assets/currents_06-DO4taP1d.avif",
+   "file_hash": "442c4893250ee2d1aebbd128f61fb48578db7d6cc33c89955910986ae972a724",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/442c4893250ee2d1aebbd128f61fb48578db7d6cc33c89955910986ae972a724.avif",
+   "file_size": 96303
+  },
+  {
+   "file_name": "assets/currents_07-C9BcR-Ag.avif",
+   "file_hash": "7f88d27b4e52de8fa7d45ba1d6d7fe264c937f44b34db02e481e17127c1f2cdd",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/7f88d27b4e52de8fa7d45ba1d6d7fe264c937f44b34db02e481e17127c1f2cdd.avif",
+   "file_size": 77692
+  },
+  {
+   "file_name": "assets/currents_08-BN2VD4F0.avif",
+   "file_hash": "9fb27dac22d40043b455310eaeb7c95115e43969c386d6e0d99705efbafd2e0f",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/9fb27dac22d40043b455310eaeb7c95115e43969c386d6e0d99705efbafd2e0f.avif",
+   "file_size": 86718
+  },
+  {
+   "file_name": "assets/currents_09-DJ2JJYvw.avif",
+   "file_hash": "c8312a5e21c073739dd1ffd8e1fc68f25b005fd7e4438aa2bdd55d7acb6eb04e",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/c8312a5e21c073739dd1ffd8e1fc68f25b005fd7e4438aa2bdd55d7acb6eb04e.avif",
+   "file_size": 71852
+  },
+  {
+   "file_name": "assets/currents_10-Wld3WoFZ.avif",
+   "file_hash": "1122bf20fe44a5617db15cbc776c6626d9794ddd6955fbf19769d6a87fc71a19",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/1122bf20fe44a5617db15cbc776c6626d9794ddd6955fbf19769d6a87fc71a19.avif",
+   "file_size": 67320
+  },
+  {
+   "file_name": "assets/currents_11-DyPYrw0j.avif",
+   "file_hash": "78cfe30357db41cb0e1cd38a8dfbb9481de12227952e73a3f83f594eb0311db4",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/78cfe30357db41cb0e1cd38a8dfbb9481de12227952e73a3f83f594eb0311db4.avif",
+   "file_size": 68063
   },
   {
    "file_name": "assets/dark_caster-Dxt08t3C.webp",
@@ -3103,6 +3253,18 @@
    "file_hash": "cda451230ea882f12f18386b8b2b0220511a8dd31cd72aedf7250ece8905ac94",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/cda451230ea882f12f18386b8b2b0220511a8dd31cd72aedf7250ece8905ac94.webp",
    "file_size": 4838
+  },
+  {
+   "file_name": "assets/deserter_sergeant-BRd_zKAL.webp",
+   "file_hash": "7bd49cd5b68650d323b8edd8d6714f079693a3d1689754e922822be7761f2abc",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/7bd49cd5b68650d323b8edd8d6714f079693a3d1689754e922822be7761f2abc.webp",
+   "file_size": 11702
+  },
+  {
+   "file_name": "assets/deserter_sergeant_portrait-DgZnW2A5.webp",
+   "file_hash": "e069e9f0423270812877f0eae984d5fdbe234d0361e3fcf4cce95513e94d2d46",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/e069e9f0423270812877f0eae984d5fdbe234d0361e3fcf4cce95513e94d2d46.webp",
+   "file_size": 4820
   },
   {
    "file_name": "assets/desperate_vagrant-smaU_u2W.webp",
@@ -3273,6 +3435,18 @@
    "file_size": 6156
   },
   {
+   "file_name": "assets/drowned_captain-D3OwAQjD.webp",
+   "file_hash": "56c44c070c91ad55971f2cc6f3c0e04c80c7057ebbda25a8fb5cb60f2e41c5ab",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/56c44c070c91ad55971f2cc6f3c0e04c80c7057ebbda25a8fb5cb60f2e41c5ab.webp",
+   "file_size": 11826
+  },
+  {
+   "file_name": "assets/drowned_captain_portrait-BWAmpdc8.webp",
+   "file_hash": "e134af9000f23439c5d74f78d79724f4bfb0868fcaa6dd8713978722e90889ef",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/e134af9000f23439c5d74f78d79724f4bfb0868fcaa6dd8713978722e90889ef.webp",
+   "file_size": 5180
+  },
+  {
    "file_name": "assets/drowned_prison-BzPyqbmu.webp",
    "file_hash": "a6028e79e3b9e7f7b9365d89ab22ba491dc5c883b29a8a243ec8ecff42443d8d",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.7.0-a/a6028e79e3b9e7f7b9365d89ab22ba491dc5c883b29a8a243ec8ecff42443d8d.webp",
@@ -3285,16 +3459,16 @@
    "file_size": 75104
   },
   {
-   "file_name": "assets/drowned_sailor-D3OwAQjD.webp",
-   "file_hash": "56c44c070c91ad55971f2cc6f3c0e04c80c7057ebbda25a8fb5cb60f2e41c5ab",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/56c44c070c91ad55971f2cc6f3c0e04c80c7057ebbda25a8fb5cb60f2e41c5ab.webp",
-   "file_size": 11826
+   "file_name": "assets/drowned_sailor-BvkakcaK.webp",
+   "file_hash": "e040a44d47ca6abc1fcd4115445fa27e08a8bacf1073fc9b8d7d850dda21a936",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/e040a44d47ca6abc1fcd4115445fa27e08a8bacf1073fc9b8d7d850dda21a936.webp",
+   "file_size": 9296
   },
   {
-   "file_name": "assets/drowned_sailor_portrait-BWAmpdc8.webp",
-   "file_hash": "e134af9000f23439c5d74f78d79724f4bfb0868fcaa6dd8713978722e90889ef",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/e134af9000f23439c5d74f78d79724f4bfb0868fcaa6dd8713978722e90889ef.webp",
-   "file_size": 5180
+   "file_name": "assets/drowned_sailor_portrait-Blo3nyzl.webp",
+   "file_hash": "9d1ee680528e3a800938ecbdb3ba1c37c348d43144d121b087acce48842807e7",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/9d1ee680528e3a800938ecbdb3ba1c37c348d43144d121b087acce48842807e7.webp",
+   "file_size": 4948
   },
   {
    "file_name": "assets/drowner-DIyItxlX.webp",
@@ -3313,6 +3487,12 @@
    "file_hash": "3b4b35fff4de47321d92a90661fe7aa3a47b7e1aa2c7e7d6bfb55e76abe8551d",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/3b4b35fff4de47321d92a90661fe7aa3a47b7e1aa2c7e7d6bfb55e76abe8551d.webp",
    "file_size": 211052
+  },
+  {
+   "file_name": "assets/dying_soldier-Bj4p7y67.avif",
+   "file_hash": "52b5d996ecec99e951b85b7accb1efb8e3092f561f21851172e6bca87d020aa0",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/52b5d996ecec99e951b85b7accb1efb8e3092f561f21851172e6bca87d020aa0.avif",
+   "file_size": 83312
   },
   {
    "file_name": "assets/echoes-0jw0UITC.webp",
@@ -3355,6 +3535,18 @@
    "file_hash": "0371bd493414293864559ad018e4545599b88d883c72e9cc456b90e8380f6170",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/0371bd493414293864559ad018e4545599b88d883c72e9cc456b90e8380f6170.webp",
    "file_size": 3314
+  },
+  {
+   "file_name": "assets/effect_barb-D8mwdM1w.webp",
+   "file_hash": "3a5016f197de4efc0f517e259f48d83d1e1d80e9e9f67dc37bf97ec2331348cd",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/3a5016f197de4efc0f517e259f48d83d1e1d80e9e9f67dc37bf97ec2331348cd.webp",
+   "file_size": 2738
+  },
+  {
+   "file_name": "assets/effect_bound_wound-Cvh4MM_u.webp",
+   "file_hash": "0019093ff0d5c5a25c55ae3a80257d2621a70bd3f0115332b3f32467674066bf",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/0019093ff0d5c5a25c55ae3a80257d2621a70bd3f0115332b3f32467674066bf.webp",
+   "file_size": 3606
   },
   {
    "file_name": "assets/effect_burn_resistance-B3uOHz2K.webp",
@@ -3459,6 +3651,12 @@
    "file_size": 3480
   },
   {
+   "file_name": "assets/effect_hull_plate-C9JZO16j.webp",
+   "file_hash": "1c1bb119fb90b6a194e5f0ad5b3ca9e2ffd1fe8308f2357e96aeafa9378c0918",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/1c1bb119fb90b6a194e5f0ad5b3ca9e2ffd1fe8308f2357e96aeafa9378c0918.webp",
+   "file_size": 2584
+  },
+  {
    "file_name": "assets/effect_ice_armor-Bu9T-v_H.webp",
    "file_hash": "be45d143055deff59df0176ff2f95d97dddff2aac5c9701a7120a2f422c327d3",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/be45d143055deff59df0176ff2f95d97dddff2aac5c9701a7120a2f422c327d3.webp",
@@ -3517,6 +3715,12 @@
    "file_hash": "f4f1174ab7e1726c8d5d0539a32105e7dc57f47f619f2eb8f890e35dd5a18ebb",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/f4f1174ab7e1726c8d5d0539a32105e7dc57f47f619f2eb8f890e35dd5a18ebb.webp",
    "file_size": 3400
+  },
+  {
+   "file_name": "assets/effect_stores_shut-enRfzlxO.webp",
+   "file_hash": "1f8f82728ce11d30b1a1c8890d8510b9ce2253fb68f5ef061df7a94d2f617fe7",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/1f8f82728ce11d30b1a1c8890d8510b9ce2253fb68f5ef061df7a94d2f617fe7.webp",
+   "file_size": 2364
   },
   {
    "file_name": "assets/effect_stun-CQrANy-m.webp",
@@ -3679,6 +3883,18 @@
    "file_hash": "7ca96a8ad45230851260b45e4ed00774dc3a3b932432011de0f69a7da09c682d",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.13.0-a/7ca96a8ad45230851260b45e4ed00774dc3a3b932432011de0f69a7da09c682d.mp3",
    "file_size": 16940
+  },
+  {
+   "file_name": "assets/enemy_death_2-DQaLChIn.mp3",
+   "file_hash": "4fc30e43e46b007cf251f6028759636292b71a3b8dddfe944d39535988cd2ccb",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/4fc30e43e46b007cf251f6028759636292b71a3b8dddfe944d39535988cd2ccb.mp3",
+   "file_size": 16556
+  },
+  {
+   "file_name": "assets/enemy_death_3-BFPht9oz.mp3",
+   "file_hash": "b1f4cb80c4061ea94677625e9fa0ed4cdfaad721be53f7012eaee4491ce401a3",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/b1f4cb80c4061ea94677625e9fa0ed4cdfaad721be53f7012eaee4491ce401a3.mp3",
+   "file_size": 19628
   },
   {
    "file_name": "assets/enemy_rally-BJEhBFjG.mp3",
@@ -4215,6 +4431,36 @@
    "file_size": 87818
   },
   {
+   "file_name": "assets/fort_breach-B218fxeT.avif",
+   "file_hash": "d24e77a3bc06c535c3ecbbc68d4628efd538c1a2ca1f9769649478e25356123f",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/d24e77a3bc06c535c3ecbbc68d4628efd538c1a2ca1f9769649478e25356123f.avif",
+   "file_size": 80782
+  },
+  {
+   "file_name": "assets/fort_castellan-_Tf515Z4.webp",
+   "file_hash": "59cae12384712641b39cb1ffa53361887c06fa27ac7a9b282e412f5910fd62be",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/59cae12384712641b39cb1ffa53361887c06fa27ac7a9b282e412f5910fd62be.webp",
+   "file_size": 9242
+  },
+  {
+   "file_name": "assets/fort_castellan_portrait-DR4ygMfd.webp",
+   "file_hash": "949c0ade79b2a9037fa066ef444a782dafafe3ae94878c64c173a674a194a658",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/949c0ade79b2a9037fa066ef444a782dafafe3ae94878c64c173a674a194a658.webp",
+   "file_size": 4916
+  },
+  {
+   "file_name": "assets/fort_corridor-D3Daz9MR.avif",
+   "file_hash": "1411901254f06849d9e91c0f55370f314d2f879be936594b49afaff602561137",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/1411901254f06849d9e91c0f55370f314d2f879be936594b49afaff602561137.avif",
+   "file_size": 72132
+  },
+  {
+   "file_name": "assets/fort_ramparts-B-q-k4vO.avif",
+   "file_hash": "0cb16e769ff13ba7ad679f47261c30f8ec210f0b3cbd2da0620d08f0a807dc48",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/0cb16e769ff13ba7ad679f47261c30f8ec210f0b3cbd2da0620d08f0a807dc48.avif",
+   "file_size": 57389
+  },
+  {
    "file_name": "assets/fort_specter-XZ7Wqfrp.webp",
    "file_hash": "bc0871641fc28e9108d6c96943386b88cdfae2a6ffbb41b018eedb700167a800",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/bc0871641fc28e9108d6c96943386b88cdfae2a6ffbb41b018eedb700167a800.webp",
@@ -4647,6 +4893,18 @@
    "file_size": 3272
   },
   {
+   "file_name": "assets/giant_sea_spider-BWv3nMFB.webp",
+   "file_hash": "cca2de022c2f18756fede2eae6c0c43b2cc362efc28c4c5be095623cc980958f",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/cca2de022c2f18756fede2eae6c0c43b2cc362efc28c4c5be095623cc980958f.webp",
+   "file_size": 8704
+  },
+  {
+   "file_name": "assets/giant_sea_spider_portrait-BJ7qTQLp.webp",
+   "file_hash": "8be18c2082d29ea549c13fe9e3efab574ebbe32ccbbe2c0bc67e588c798ae22e",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/8be18c2082d29ea549c13fe9e3efab574ebbe32ccbbe2c0bc67e588c798ae22e.webp",
+   "file_size": 4748
+  },
+  {
    "file_name": "assets/gilded_construct-EcU6SFHg.webp",
    "file_hash": "fc50d3ad1705ab969c63b93698b3d0ba9d6af8956c3e072c6b7569b1397fd717",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/fc50d3ad1705ab969c63b93698b3d0ba9d6af8956c3e072c6b7569b1397fd717.webp",
@@ -5019,10 +5277,46 @@
    "file_size": 4894
   },
   {
+   "file_name": "assets/gunner-DcN-Omd1.webp",
+   "file_hash": "2c0834659d1c884e527738a5e6da3524ce0fd7dcf4b4ec85588949a2f23fbf80",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/2c0834659d1c884e527738a5e6da3524ce0fd7dcf4b4ec85588949a2f23fbf80.webp",
+   "file_size": 9748
+  },
+  {
+   "file_name": "assets/gunner_portrait-CmVyjYSu.webp",
+   "file_hash": "73e3e261dbb7400c2a69728f2493c6729bfb9f30c0f8ffb5a4098265b3e2aae2",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/73e3e261dbb7400c2a69728f2493c6729bfb9f30c0f8ffb5a4098265b3e2aae2.webp",
+   "file_size": 4994
+  },
+  {
    "file_name": "assets/hall_of_legends-_T_I_IL-.avif",
    "file_hash": "7dbf8586d938c2356d4a7102b0b244e7a8f7e1d5763b2d3596836f0a56f97b6f",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/7dbf8586d938c2356d4a7102b0b244e7a8f7e1d5763b2d3596836f0a56f97b6f.avif",
    "file_size": 218543
+  },
+  {
+   "file_name": "assets/harpooner-C9mu2N8F.webp",
+   "file_hash": "8c93015b5ec5824ac6862162d5511f4386e0ab0b17437ade8154bcf35a46777a",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/8c93015b5ec5824ac6862162d5511f4386e0ab0b17437ade8154bcf35a46777a.webp",
+   "file_size": 11858
+  },
+  {
+   "file_name": "assets/harpooner_feral-CBeDAmPY.webp",
+   "file_hash": "ddd726976d6cf5b087e51641eabd830a0ab9c317e0c975b09c827c2386203417",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/ddd726976d6cf5b087e51641eabd830a0ab9c317e0c975b09c827c2386203417.webp",
+   "file_size": 12020
+  },
+  {
+   "file_name": "assets/harpooner_feral_portrait-BSXoij5t.webp",
+   "file_hash": "788bb46e683af59a78bcbca0ea499c0de13b080392c25afb3e89e06077fef008",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/788bb46e683af59a78bcbca0ea499c0de13b080392c25afb3e89e06077fef008.webp",
+   "file_size": 5316
+  },
+  {
+   "file_name": "assets/harpooner_portrait-Bw8lLZ6j.webp",
+   "file_hash": "7c73495964d4312ef7b5875ca4058445a03bfc1320c4cbf20361da09d9699061",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/7c73495964d4312ef7b5875ca4058445a03bfc1320c4cbf20361da09d9699061.webp",
+   "file_size": 5206
   },
   {
    "file_name": "assets/harpy-nf_EKjws.webp",
@@ -5047,6 +5341,12 @@
    "file_hash": "c83ec9ee3dc2420bf7b717cb1d7b4e2e87711c01341da6f1a6beb50c82051be5",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/c83ec9ee3dc2420bf7b717cb1d7b4e2e87711c01341da6f1a6beb50c82051be5.webp",
    "file_size": 4784
+  },
+  {
+   "file_name": "assets/harvest_plait_day-CPPcfelN.webp",
+   "file_hash": "17ee19d3819e16fb401d899f0c7a28e9550efa707f7cf9313968f6ba01e30c6a",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/17ee19d3819e16fb401d899f0c7a28e9550efa707f7cf9313968f6ba01e30c6a.webp",
+   "file_size": 6180
   },
   {
    "file_name": "assets/heads-BsuEJEsa.webp",
@@ -5223,10 +5523,28 @@
    "file_size": 8876
   },
   {
+   "file_name": "assets/hit_magic_2-DufJAxZu.mp3",
+   "file_hash": "5ef8f89e7733e0a1130b4f47f0691ff90cd0bab637211ff2b4b1d4ce19285759",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/5ef8f89e7733e0a1130b4f47f0691ff90cd0bab637211ff2b4b1d4ce19285759.mp3",
+   "file_size": 8876
+  },
+  {
+   "file_name": "assets/hit_magic_3-BMC-8tsK.mp3",
+   "file_hash": "17d789219eea1b705ee24a6424333101fdf094b8fd3fed81416cc717937290fc",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/17d789219eea1b705ee24a6424333101fdf094b8fd3fed81416cc717937290fc.mp3",
+   "file_size": 8876
+  },
+  {
    "file_name": "assets/hit_physical-BE7otl7f.mp3",
    "file_hash": "16c389b7cf543a2f7b515fa65c840ff74fa1010b0849cd33ba7540b99f45b277",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.7.0-a/16c389b7cf543a2f7b515fa65c840ff74fa1010b0849cd33ba7540b99f45b277.mp3",
    "file_size": 15984
+  },
+  {
+   "file_name": "assets/hit_physical_2-DX0mRF2X.mp3",
+   "file_hash": "6dfc74eda2cde1ef0f1507ae85490fda0b5067ad3ab5c0b0b650cde96206d85e",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/6dfc74eda2cde1ef0f1507ae85490fda0b5067ad3ab5c0b0b650cde96206d85e.mp3",
+   "file_size": 9644
   },
   {
    "file_name": "assets/hollow_kiln-BePIlM7C.webp",
@@ -5385,33 +5703,39 @@
    "file_size": 5148
   },
   {
+   "file_name": "assets/icon_current-BbzDceFy.webp",
+   "file_hash": "f2180218f659094f834d265236cfa19d5e811e8d0745b6b19d11f5dc67211ba5",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f2180218f659094f834d265236cfa19d5e811e8d0745b6b19d11f5dc67211ba5.webp",
+   "file_size": 3412
+  },
+  {
    "file_name": "assets/ignition-DbEDa6C_.mp3",
    "file_hash": "d549eb0a21626c581e77cdb2216c569cca43fdbc80e319c9e24d78729f628a1a",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.7.0-a/d549eb0a21626c581e77cdb2216c569cca43fdbc80e319c9e24d78729f628a1a.mp3",
    "file_size": 41469
   },
   {
-   "file_name": "assets/index-7KNZyJth.css",
-   "file_hash": "2b3f2cc44214333a8ce05432c5187d6b49cc613dd41d16b38542109bebf7b42c",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/2b3f2cc44214333a8ce05432c5187d6b49cc613dd41d16b38542109bebf7b42c.css",
-   "file_size": 822846
-  },
-  {
-   "file_name": "assets/index-A0d7HdXx.js",
-   "file_hash": "e9cb8012e0542c723bfe44eed2008d343947f1eb53d5d37c2124d34b59908c41",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/e9cb8012e0542c723bfe44eed2008d343947f1eb53d5d37c2124d34b59908c41.js",
-   "file_size": 5487501
-  },
-  {
-   "file_name": "assets/index-BDLGPWoa.js",
-   "file_hash": "92c05d8e6690c1bec65ade3afab73f4bc0dac7e18e78300c8ae72aec88f6712c",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/92c05d8e6690c1bec65ade3afab73f4bc0dac7e18e78300c8ae72aec88f6712c.js",
+   "file_name": "assets/index-2pYsQLZs.js",
+   "file_hash": "d684523e456993d4450aeadd355a1404857b6d3c5be27ce856293fc102f3c764",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/d684523e456993d4450aeadd355a1404857b6d3c5be27ce856293fc102f3c764.js",
    "file_size": 1408
   },
   {
-   "file_name": "assets/index-DeU0ohcA.js",
-   "file_hash": "891482b16edc89af4c8d6406626fad064473f67d75c09fc24b920ab8eadf0b3b",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/891482b16edc89af4c8d6406626fad064473f67d75c09fc24b920ab8eadf0b3b.js",
+   "file_name": "assets/index-3Zg9o1Jh.css",
+   "file_hash": "248fc4214970bcfa0d26197b6019b72ee4d97653fc7ebac177400ed8cb29fe7a",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/248fc4214970bcfa0d26197b6019b72ee4d97653fc7ebac177400ed8cb29fe7a.css",
+   "file_size": 823551
+  },
+  {
+   "file_name": "assets/index-BGUoU7AV.js",
+   "file_hash": "f6048eeaae6c76a52f0946f30432ef08bb540d7e54c438a252aa814b159e4793",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f6048eeaae6c76a52f0946f30432ef08bb540d7e54c438a252aa814b159e4793.js",
+   "file_size": 5625643
+  },
+  {
+   "file_name": "assets/index-DkrYomq8.js",
+   "file_hash": "e48c70c7e4056747178c37f50f7b6553af9f5313e71bb48b78e02cfba501ba32",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/e48c70c7e4056747178c37f50f7b6553af9f5313e71bb48b78e02cfba501ba32.js",
    "file_size": 333
   },
   {
@@ -5491,6 +5815,12 @@
    "file_hash": "b9e04921603bf8a882f06d7438793d70c98a05171b1d2033969ae54003065415",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-a/b9e04921603bf8a882f06d7438793d70c98a05171b1d2033969ae54003065415.webp",
    "file_size": 2884
+  },
+  {
+   "file_name": "assets/ione-LKCJI7kV.avif",
+   "file_hash": "ef406bd235710c3642839bf49520dee263ba165d6aa3ef0ed7c8e65a192e2de5",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/ef406bd235710c3642839bf49520dee263ba165d6aa3ef0ed7c8e65a192e2de5.avif",
+   "file_size": 138135
   },
   {
    "file_name": "assets/iron_oath_room-Dwd-v81f.webp",
@@ -7419,10 +7749,10 @@
    "file_size": 5530
   },
   {
-   "file_name": "assets/outer_currents-BQKFqa0W.webp",
-   "file_hash": "50dce5f140f02cc4394311cc64e4f163b8b878783db8edd949dcbc8d6f35a5b4",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.7.0-a/50dce5f140f02cc4394311cc64e4f163b8b878783db8edd949dcbc8d6f35a5b4.webp",
-   "file_size": 63002
+   "file_name": "assets/outer_currents-BqNSWX7n.webp",
+   "file_hash": "06ca66e729c4b62e00de1311f5743b413ca8a96efbe8c38d6cff0afa5a7d191e",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/06ca66e729c4b62e00de1311f5743b413ca8a96efbe8c38d6cff0afa5a7d191e.webp",
+   "file_size": 479054
   },
   {
    "file_name": "assets/outer_currents-CZxyKQDf.webp",
@@ -7791,6 +8121,30 @@
    "file_size": 7340
   },
   {
+   "file_name": "assets/poison_tick_2-gf2sMbHm.mp3",
+   "file_hash": "30fb8f126c9265f5b47caab147c51f43ec7c9b103eb536f9d17fafb5e4dd714e",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/30fb8f126c9265f5b47caab147c51f43ec7c9b103eb536f9d17fafb5e4dd714e.mp3",
+   "file_size": 5420
+  },
+  {
+   "file_name": "assets/powder_monkey-D3lELmRp.webp",
+   "file_hash": "a6fe51a3c52dad837165fe9db1be905cf372c020ab8ccff8ff4de4c7f36c31b3",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/a6fe51a3c52dad837165fe9db1be905cf372c020ab8ccff8ff4de4c7f36c31b3.webp",
+   "file_size": 10666
+  },
+  {
+   "file_name": "assets/powder_monkey_keg-9PqmDGmf.webp",
+   "file_hash": "71ac85fe5fc866f768ad4b80dd83cb8cbb76f8fc5f1bba812dfbaa9131d5b301",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/71ac85fe5fc866f768ad4b80dd83cb8cbb76f8fc5f1bba812dfbaa9131d5b301.webp",
+   "file_size": 12772
+  },
+  {
+   "file_name": "assets/powder_monkey_portrait-DtAhcL32.webp",
+   "file_hash": "4bf6164142784d8abd9feb7617302faae0d84ad4d7cb69bd167cc997b5f7f663",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/4bf6164142784d8abd9feb7617302faae0d84ad4d7cb69bd167cc997b5f7f663.webp",
+   "file_size": 5262
+  },
+  {
    "file_name": "assets/pressure_vent-B6xlfhlI.mp3",
    "file_hash": "fa9bc80f6b2ebac8dd5d5d5d1ed650fbaff2150646d9265a35c270a467e6210d",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.13.0-a/fa9bc80f6b2ebac8dd5d5d5d1ed650fbaff2150646d9265a35c270a467e6210d.mp3",
@@ -7873,6 +8227,18 @@
    "file_hash": "2f9548195fcfabd82c320de342c8e3baa5fa98c3043e945721b1e5a62a0f3812",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/2f9548195fcfabd82c320de342c8e3baa5fa98c3043e945721b1e5a62a0f3812.avif",
    "file_size": 204526
+  },
+  {
+   "file_name": "assets/purser-BSgghl--.webp",
+   "file_hash": "079cd2d90d2b4e98bb3f93cb6fccd90bd4a3b8da5bb96633f7356661fb35ab99",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/079cd2d90d2b4e98bb3f93cb6fccd90bd4a3b8da5bb96633f7356661fb35ab99.webp",
+   "file_size": 9300
+  },
+  {
+   "file_name": "assets/purser_portrait-zfIXz80W.webp",
+   "file_hash": "64ac37fd888ef77da1e5a4d4ee10770287e887ef9b746bf2759990b238359f5b",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/64ac37fd888ef77da1e5a4d4ee10770287e887ef9b746bf2759990b238359f5b.webp",
+   "file_size": 5102
   },
   {
    "file_name": "assets/pyroclast-w3QnOiiY.webp",
@@ -8751,34 +9117,34 @@
    "file_size": 6220
   },
   {
-   "file_name": "assets/shipyard_01-Dzg6xBzq.avif",
-   "file_hash": "7b46b376c421ac4f4547d428aa1efc57e46515292f3bd25df8d2858deec1f0e8",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/7b46b376c421ac4f4547d428aa1efc57e46515292f3bd25df8d2858deec1f0e8.avif",
-   "file_size": 98638
+   "file_name": "assets/shipyard_01-DiLpUYlI.avif",
+   "file_hash": "0912a1389cb5fd95449366cc30d0d57b62e7eef548448306658fe33187ebd9de",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/0912a1389cb5fd95449366cc30d0d57b62e7eef548448306658fe33187ebd9de.avif",
+   "file_size": 85341
   },
   {
-   "file_name": "assets/shipyard_02-ClOcswKV.avif",
-   "file_hash": "c58d1f690e030ab19f6eb6e266db7ceae5f6fd1bd7c8dddd14fd7602199ed650",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/c58d1f690e030ab19f6eb6e266db7ceae5f6fd1bd7c8dddd14fd7602199ed650.avif",
-   "file_size": 107292
+   "file_name": "assets/shipyard_02-Csx2NFwY.avif",
+   "file_hash": "85850a712b7f00cf0ecf39900511abc23772ba83db596e2ea78a099ef231ff30",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/85850a712b7f00cf0ecf39900511abc23772ba83db596e2ea78a099ef231ff30.avif",
+   "file_size": 84510
   },
   {
-   "file_name": "assets/shipyard_03-BOYDW8g-.avif",
-   "file_hash": "b1d197d8220b836dc15e21d6f3878bea7f9d65dfb67cc174be2c86bf9852fea2",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/b1d197d8220b836dc15e21d6f3878bea7f9d65dfb67cc174be2c86bf9852fea2.avif",
-   "file_size": 114188
+   "file_name": "assets/shipyard_03-D6AiEUh2.avif",
+   "file_hash": "9ac3b7eea3a0466e5ef46b6f3362489634312c37b29be367201aa9c0b7c1ccdf",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/9ac3b7eea3a0466e5ef46b6f3362489634312c37b29be367201aa9c0b7c1ccdf.avif",
+   "file_size": 77724
   },
   {
-   "file_name": "assets/shipyard_04-CFAgfkAG.avif",
-   "file_hash": "aff42d7dad06d2a51f6c83af539adad65b17ae14110fa0cdca49c7d618155e62",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/aff42d7dad06d2a51f6c83af539adad65b17ae14110fa0cdca49c7d618155e62.avif",
-   "file_size": 119705
+   "file_name": "assets/shipyard_04-C6oedcqr.avif",
+   "file_hash": "1cf351e11b3072fe001211162a3a371bf93882fa024cce27c375b49b867e23c1",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/1cf351e11b3072fe001211162a3a371bf93882fa024cce27c375b49b867e23c1.avif",
+   "file_size": 64756
   },
   {
-   "file_name": "assets/shipyard_05-DuOzHg8Q.avif",
-   "file_hash": "17695e1db4f3cd256589f0724a5d36bc975519fa52cf0dc2a6f026e7adac80ab",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/17695e1db4f3cd256589f0724a5d36bc975519fa52cf0dc2a6f026e7adac80ab.avif",
-   "file_size": 90835
+   "file_name": "assets/shipyard_05-CGnLY3VN.avif",
+   "file_hash": "2f0d8e029870f6b974c494a0c752d3bf305d29a64ab54d606a2db652353441e9",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/2f0d8e029870f6b974c494a0c752d3bf305d29a64ab54d606a2db652353441e9.avif",
+   "file_size": 84306
   },
   {
    "file_name": "assets/shrieker-CpaKDZAt.webp",
@@ -9285,58 +9651,58 @@
    "file_size": 4326
   },
   {
-   "file_name": "assets/street_urchin-CFplEBjR.avif",
-   "file_hash": "3c2e9eb360ff2e5b94fdce030a01c17cd8e25d833c559a94ffc97d555c418739",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.7.0-b/3c2e9eb360ff2e5b94fdce030a01c17cd8e25d833c559a94ffc97d555c418739.avif",
-   "file_size": 76982
+   "file_name": "assets/street_urchin-AUm0rKk1.avif",
+   "file_hash": "1a2d4d245f5569d81acf32a1bcc142d83fa1442e9792a2f2554c1a11e6ecb6ca",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/1a2d4d245f5569d81acf32a1bcc142d83fa1442e9792a2f2554c1a11e6ecb6ca.avif",
+   "file_size": 63983
   },
   {
-   "file_name": "assets/street_urchin-JxGM7ote.webp",
-   "file_hash": "b9e6917e720f76ae74a08f7ce884b6df2d7144d97d65fd0ce30ab6a99a031db1",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/b9e6917e720f76ae74a08f7ce884b6df2d7144d97d65fd0ce30ab6a99a031db1.webp",
-   "file_size": 7508
+   "file_name": "assets/street_urchin-DSPr_wUF.avif",
+   "file_hash": "ba9dd6f35e7c8da34b54f6c451cbab34f70d6970b1b1fd00dc4ffaa924a2b694",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/ba9dd6f35e7c8da34b54f6c451cbab34f70d6970b1b1fd00dc4ffaa924a2b694.avif",
+   "file_size": 75947
   },
   {
-   "file_name": "assets/street_urchin-u74vPqHY.avif",
-   "file_hash": "e0fb47e2fe309854cc408b1a7a7d4c379c1224c48680ccf431ddb1bb00864c5b",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.12.2-a/e0fb47e2fe309854cc408b1a7a7d4c379c1224c48680ccf431ddb1bb00864c5b.avif",
-   "file_size": 79316
+   "file_name": "assets/street_urchin-DxDkbTQr.webp",
+   "file_hash": "2e2d945b2d89bbdbcb7c73701504761660aaa9c8ddfc124a299f6145bce1e0d5",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/2e2d945b2d89bbdbcb7c73701504761660aaa9c8ddfc124a299f6145bce1e0d5.webp",
+   "file_size": 4822
   },
   {
-   "file_name": "assets/street_urchin_activation-D5mP-UZu.webp",
-   "file_hash": "3a23a9fb42ca615887d5b2700c38d87922e389e315e0be03b55cc89e9f79fc4c",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/3a23a9fb42ca615887d5b2700c38d87922e389e315e0be03b55cc89e9f79fc4c.webp",
-   "file_size": 3284
+   "file_name": "assets/street_urchin_activation-CN1S6I3p.webp",
+   "file_hash": "400e99817f01dbd054467f5b9c039682f4357e354b12236aa6655ad46fafd8e9",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/400e99817f01dbd054467f5b9c039682f4357e354b12236aa6655ad46fafd8e9.webp",
+   "file_size": 1730
   },
   {
-   "file_name": "assets/street_urchin_attack-15sHvdys.webp",
-   "file_hash": "d330584f40a767ec5cc34a23be1b508afcb8777dbef302d0ad0270ab6470bb95",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/d330584f40a767ec5cc34a23be1b508afcb8777dbef302d0ad0270ab6470bb95.webp",
-   "file_size": 2784
+   "file_name": "assets/street_urchin_attack-CzRn_h_N.webp",
+   "file_hash": "6122e0757da66d36927c69e8d2c05a7fad7c90c2c771b5eac144bfe30d9d2d6a",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/6122e0757da66d36927c69e8d2c05a7fad7c90c2c771b5eac144bfe30d9d2d6a.webp",
+   "file_size": 13798
   },
   {
-   "file_name": "assets/street_urchin_attack-Co7USwxr.webp",
-   "file_hash": "84aceac47e96ab4ff45dbe282ca1d4142b7c94ab05d5153522917af410fb0c02",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.1-a/84aceac47e96ab4ff45dbe282ca1d4142b7c94ab05d5153522917af410fb0c02.webp",
-   "file_size": 21022
+   "file_name": "assets/street_urchin_attack-Del0CfT4.webp",
+   "file_hash": "ff127792e855ec42eb9e1d700a89eecdbf50f770c37ae8eea5e58683e2ed046d",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/ff127792e855ec42eb9e1d700a89eecdbf50f770c37ae8eea5e58683e2ed046d.webp",
+   "file_size": 1780
   },
   {
-   "file_name": "assets/street_urchin_hit-BccR5sZg.webp",
-   "file_hash": "588767c0e5ebe5848c992677cbcd4bf25d9e1ad74f2645faa0400c3e132ee9c7",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/588767c0e5ebe5848c992677cbcd4bf25d9e1ad74f2645faa0400c3e132ee9c7.webp",
-   "file_size": 3054
+   "file_name": "assets/street_urchin_hit-C4Bx7fEQ.webp",
+   "file_hash": "cec10f2982e825d084cbeed862d6d0557b114e1bb3f3ad511a0ecc1e636a485c",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/cec10f2982e825d084cbeed862d6d0557b114e1bb3f3ad511a0ecc1e636a485c.webp",
+   "file_size": 1714
   },
   {
-   "file_name": "assets/street_urchin_idle-53E19k3C.webp",
-   "file_hash": "fc69865792859534be0982e307f76c9f3020b1eed55b6c7f22dc7c341d0c95a7",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/fc69865792859534be0982e307f76c9f3020b1eed55b6c7f22dc7c341d0c95a7.webp",
-   "file_size": 16202
+   "file_name": "assets/street_urchin_idle-OAxDPzH3.webp",
+   "file_hash": "2bda50fef19bb1d4b71e6b8652169da1ff5e22c792a05ba478b9653cc7d0a087",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/2bda50fef19bb1d4b71e6b8652169da1ff5e22c792a05ba478b9653cc7d0a087.webp",
+   "file_size": 10620
   },
   {
-   "file_name": "assets/street_urchin_portrait-Dy6k1_a9.webp",
-   "file_hash": "406449ab21150a8d6b15d38731103b4e815eaa93d4487df9c893b607a1082580",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/406449ab21150a8d6b15d38731103b4e815eaa93d4487df9c893b607a1082580.webp",
-   "file_size": 3558
+   "file_name": "assets/street_urchin_portrait-Bkch07xH.webp",
+   "file_hash": "557b6fb0af3934cea2fe4e3e5d520be8719e9c3feef42d930126f155c37a8351",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/557b6fb0af3934cea2fe4e3e5d520be8719e9c3feef42d930126f155c37a8351.webp",
+   "file_size": 3062
   },
   {
    "file_name": "assets/summit_01-z8fH5OKp.avif",
@@ -9565,6 +9931,12 @@
    "file_hash": "3cff459f816ad28b784b5d5472519643586aefb6d0dcb251b735c4433b6ee8f0",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.2.0-a/3cff459f816ad28b784b5d5472519643586aefb6d0dcb251b735c4433b6ee8f0.mp3",
    "file_size": 5036
+  },
+  {
+   "file_name": "assets/target_select_2-DVJ9EBfB.mp3",
+   "file_hash": "10a1435da695bd576ac10507cb2b4f169876edd3dd8f52272f34ec77966f3f4a",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/10a1435da695bd576ac10507cb2b4f169876edd3dd8f52272f34ec77966f3f4a.mp3",
+   "file_size": 4652
   },
   {
    "file_name": "assets/taskmaster-Ccml37u6.webp",
@@ -10221,16 +10593,16 @@
    "file_size": 4494
   },
   {
-   "file_name": "assets/tide_lurker-DHMRNeLj.webp",
-   "file_hash": "6821519d8a0014521f9033e35d1b772dd357ead1453919489114dae2d971854a",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/6821519d8a0014521f9033e35d1b772dd357ead1453919489114dae2d971854a.webp",
-   "file_size": 12264
+   "file_name": "assets/tide_lurker-CRw64YwJ.webp",
+   "file_hash": "544c89454d4cb0760367e74d0c63cad9a1d06abe5d744cf30fb55cedc8f38685",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/544c89454d4cb0760367e74d0c63cad9a1d06abe5d744cf30fb55cedc8f38685.webp",
+   "file_size": 11236
   },
   {
-   "file_name": "assets/tide_lurker_portrait-CyRpwHoB.webp",
-   "file_hash": "f302a5bd11337793551b6ac7814806e97fd0a2ea3813a1941323766bb0f4c0fb",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/f302a5bd11337793551b6ac7814806e97fd0a2ea3813a1941323766bb0f4c0fb.webp",
-   "file_size": 6338
+   "file_name": "assets/tide_lurker_portrait-BZVy3RZH.webp",
+   "file_hash": "2fcb069084c6e4e5551da0e0721adeb53bf0973d2f4e4018c68163550ace5f8f",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/2fcb069084c6e4e5551da0e0721adeb53bf0973d2f4e4018c68163550ace5f8f.webp",
+   "file_size": 7092
   },
   {
    "file_name": "assets/tide_priest-DojqhmxO.webp",
@@ -10245,34 +10617,76 @@
    "file_size": 4808
   },
   {
-   "file_name": "assets/tidewall_01-CTU9bTXk.avif",
-   "file_hash": "d8080195587378c4108bb7e7cdffc98a70f398f1084d9cff5b39c062ae6be16a",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/d8080195587378c4108bb7e7cdffc98a70f398f1084d9cff5b39c062ae6be16a.avif",
-   "file_size": 100375
+   "file_name": "assets/tidewall_01-VKWkHk9i.avif",
+   "file_hash": "f8b11bda3846011242e9920c99fb7fd7f1c680d180a24e46912d7dedd2c70011",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f8b11bda3846011242e9920c99fb7fd7f1c680d180a24e46912d7dedd2c70011.avif",
+   "file_size": 78142
   },
   {
-   "file_name": "assets/tidewall_02-B8SaWdkP.avif",
-   "file_hash": "63919db6e290a406193d75db808122de622d8f0b647f1718c26c450d86e921f6",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/63919db6e290a406193d75db808122de622d8f0b647f1718c26c450d86e921f6.avif",
-   "file_size": 110874
+   "file_name": "assets/tidewall_02-BeejFWi4.avif",
+   "file_hash": "70c64badbb6b3b6a479fb4959e6a8649e2c80eb02717b7378267746787852db6",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/70c64badbb6b3b6a479fb4959e6a8649e2c80eb02717b7378267746787852db6.avif",
+   "file_size": 76199
   },
   {
-   "file_name": "assets/tidewall_03-DSvTljx-.avif",
-   "file_hash": "82180887faecfaa864a51b5f8abf6840585f5ea39dcb7346851b00f8edb26878",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/82180887faecfaa864a51b5f8abf6840585f5ea39dcb7346851b00f8edb26878.avif",
-   "file_size": 142701
+   "file_name": "assets/tidewall_03-B7iKWCCM.avif",
+   "file_hash": "03b215d0758274dd8c862369f746a6541f19d7a69a12e8d103bf785bd5053613",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/03b215d0758274dd8c862369f746a6541f19d7a69a12e8d103bf785bd5053613.avif",
+   "file_size": 85208
   },
   {
-   "file_name": "assets/tidewall_04-lsYwwqzN.avif",
-   "file_hash": "0aa6c818418b6b9db5f9b58adb1da3dabdd51a7f3fe29f062f6c6474e3ce9061",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/0aa6c818418b6b9db5f9b58adb1da3dabdd51a7f3fe29f062f6c6474e3ce9061.avif",
-   "file_size": 101942
+   "file_name": "assets/tidewall_04-BMzWzxpw.avif",
+   "file_hash": "f192aae89f6259d869e9d3f5b5399d22696b44563a50e2f361113daec2461b15",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f192aae89f6259d869e9d3f5b5399d22696b44563a50e2f361113daec2461b15.avif",
+   "file_size": 92738
   },
   {
-   "file_name": "assets/tidewall_05-Dum0ADPA.avif",
-   "file_hash": "9bf572acc8ec2f0a46078a19341c21e7a930c9a8ba0a1edcb1cff9c38e04837e",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.16.0-b/9bf572acc8ec2f0a46078a19341c21e7a930c9a8ba0a1edcb1cff9c38e04837e.avif",
-   "file_size": 106258
+   "file_name": "assets/tidewall_05-B6guT6SN.avif",
+   "file_hash": "0fe417b429ea64c0ef263c7c7728ca3cf6ba2882748c30fc9bc51106e04db473",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/0fe417b429ea64c0ef263c7c7728ca3cf6ba2882748c30fc9bc51106e04db473.avif",
+   "file_size": 60692
+  },
+  {
+   "file_name": "assets/tidewall_06-Dy2GNQOo.avif",
+   "file_hash": "42a1e3415af347fae72ac206cafd3f0b67ee2888f48cb4b764c51f77f857806f",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/42a1e3415af347fae72ac206cafd3f0b67ee2888f48cb4b764c51f77f857806f.avif",
+   "file_size": 72731
+  },
+  {
+   "file_name": "assets/tidewall_07-nnjQsvog.avif",
+   "file_hash": "a8d0e973c380e9b5a10a178bfaacf0e69229ab6d1375bf071960346f24068e83",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/a8d0e973c380e9b5a10a178bfaacf0e69229ab6d1375bf071960346f24068e83.avif",
+   "file_size": 73312
+  },
+  {
+   "file_name": "assets/tidewall_08-DseuKgS4.avif",
+   "file_hash": "6bab193af1334667202e15947a387929a4e488638c1019c6815a255d40386082",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/6bab193af1334667202e15947a387929a4e488638c1019c6815a255d40386082.avif",
+   "file_size": 82656
+  },
+  {
+   "file_name": "assets/tidewall_09-JbIL-UOW.avif",
+   "file_hash": "777be412b63cdfb4a067297426cb56fa2170870ad829c8babe4720143012a6ad",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/777be412b63cdfb4a067297426cb56fa2170870ad829c8babe4720143012a6ad.avif",
+   "file_size": 70872
+  },
+  {
+   "file_name": "assets/tidewall_10-Du5ZpJBy.avif",
+   "file_hash": "c8f2c6b5f7b23f9af64d574b494ef5f68f02f4c11f040e900de567f85aa17449",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/c8f2c6b5f7b23f9af64d574b494ef5f68f02f4c11f040e900de567f85aa17449.avif",
+   "file_size": 72556
+  },
+  {
+   "file_name": "assets/tidewall_11-CoCCWUSU.avif",
+   "file_hash": "7a28bfe1c470d07cb4e44a82810e46d11698f78fb1c9c5cb5a41f2f2df822a25",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/7a28bfe1c470d07cb4e44a82810e46d11698f78fb1c9c5cb5a41f2f2df822a25.avif",
+   "file_size": 67483
+  },
+  {
+   "file_name": "assets/tidewall_ruins-BfbcLtFb.webp",
+   "file_hash": "680cb3c078bdc5a150105fb041e44275623ac239c4e14c45f6cf81c41a203664",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/680cb3c078bdc5a150105fb041e44275623ac239c4e14c45f6cf81c41a203664.webp",
+   "file_size": 431154
   },
   {
    "file_name": "assets/tidewall_ruins-BzWiJ7es.webp",
@@ -10281,10 +10695,10 @@
    "file_size": 72556
   },
   {
-   "file_name": "assets/tidewall_ruins-DQpbwYK1.webp",
-   "file_hash": "28d8295fc8b1566a68319c011dd05f696852713b6222fda2b9b02b9998a237c3",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.7.0-b/28d8295fc8b1566a68319c011dd05f696852713b6222fda2b9b02b9998a237c3.webp",
-   "file_size": 36526
+   "file_name": "assets/tidewall_stall-_Fg5iD-r.avif",
+   "file_hash": "40380f777a3aeec74c1f910b644bb6cb623a624fd78137099b97548a2a82b6db",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/40380f777a3aeec74c1f910b644bb6cb623a624fd78137099b97548a2a82b6db.avif",
+   "file_size": 76383
   },
   {
    "file_name": "assets/timer-D1tDHibQ.webp",
@@ -10513,6 +10927,12 @@
    "file_hash": "24d34e4b36502e7c6ea566066ab8e7a8137b1ffcb922aad5038b2cc8860b3ac0",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.2.0-a/24d34e4b36502e7c6ea566066ab8e7a8137b1ffcb922aad5038b2cc8860b3ac0.mp3",
    "file_size": 4652
+  },
+  {
+   "file_name": "assets/turn_enemy_2-BhKtocDL.mp3",
+   "file_hash": "74bf1b461dfdd9c5e6fbca93c8e04eb0b50658266150774d0ddfb9cdc37f0550",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/74bf1b461dfdd9c5e6fbca93c8e04eb0b50658266150774d0ddfb9cdc37f0550.mp3",
+   "file_size": 8108
   },
   {
    "file_name": "assets/turn_hero-D2ipYeT6.mp3",
@@ -11079,6 +11499,30 @@
    "file_size": 6878
   },
   {
+   "file_name": "assets/wall_guard-DD4obWiu.webp",
+   "file_hash": "59ccd479a7d7386e45395fd5b6b76b2b417a8f27fdda77dbcee840f7f7742bea",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/59ccd479a7d7386e45395fd5b6b76b2b417a8f27fdda77dbcee840f7f7742bea.webp",
+   "file_size": 10742
+  },
+  {
+   "file_name": "assets/wall_guard_feral-CQPp8Kgp.webp",
+   "file_hash": "b5c45328ca2c03fa58efd392b4db4974e96b5a903a0da8761e61fe91f2b2cae0",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/b5c45328ca2c03fa58efd392b4db4974e96b5a903a0da8761e61fe91f2b2cae0.webp",
+   "file_size": 14884
+  },
+  {
+   "file_name": "assets/wall_guard_feral_portrait-CL5ZP_CA.webp",
+   "file_hash": "76dc0a15bd1f7576cf0edd2c34f7196566a3aa11c624f31ed058da8cfca9edbf",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/76dc0a15bd1f7576cf0edd2c34f7196566a3aa11c624f31ed058da8cfca9edbf.webp",
+   "file_size": 5724
+  },
+  {
+   "file_name": "assets/wall_guard_portrait-DB-lb-ch.webp",
+   "file_hash": "48d2c3fe5b3c3923213b55fe4ec55f5e36a31a69c7e11feb93ab6951706f8e7c",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/48d2c3fe5b3c3923213b55fe4ec55f5e36a31a69c7e11feb93ab6951706f8e7c.webp",
+   "file_size": 4950
+  },
+  {
    "file_name": "assets/wandering_bard-BOxyrNaS.avif",
    "file_hash": "643a9029c72e894397cf6f47c4a1905f14d9658232cbccfec450203938b72e18",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.7.0-b/643a9029c72e894397cf6f47c4a1905f14d9658232cbccfec450203938b72e18.avif",
@@ -11163,33 +11607,33 @@
    "file_size": 13484
   },
   {
-   "file_name": "assets/web-BusM3lfL.js",
-   "file_hash": "88635ab1ca1af77e3197e135d11bad30c5ff0c0eebc7bc39ff854d94d7c3d953",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/88635ab1ca1af77e3197e135d11bad30c5ff0c0eebc7bc39ff854d94d7c3d953.js",
-   "file_size": 842
-  },
-  {
-   "file_name": "assets/web-C85YjbzD.js",
-   "file_hash": "02e5552eb90f1638e41699194494e70122b104251b11646498aa46c9e165283c",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/02e5552eb90f1638e41699194494e70122b104251b11646498aa46c9e165283c.js",
+   "file_name": "assets/web-C5XwpJL6.js",
+   "file_hash": "f647c8a30c809b873cf171ebb14d30e6a3746e59b992616dc56897cef46dd9fa",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/f647c8a30c809b873cf171ebb14d30e6a3746e59b992616dc56897cef46dd9fa.js",
    "file_size": 8717
   },
   {
-   "file_name": "assets/web-DbCY7qKF.js",
-   "file_hash": "853a16b33c2aec950463d27370200b217b98711002c7ffbdd2e10d1dd6204d2a",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/853a16b33c2aec950463d27370200b217b98711002c7ffbdd2e10d1dd6204d2a.js",
-   "file_size": 2440
-  },
-  {
-   "file_name": "assets/web-wbjYoVPP.js",
-   "file_hash": "4723286a9ab460b1503563d91f718bf03c572aeb4aab3e4d135d8258df4b7f50",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/4723286a9ab460b1503563d91f718bf03c572aeb4aab3e4d135d8258df4b7f50.js",
+   "file_name": "assets/web-DJkOyCmi.js",
+   "file_hash": "8b2e502a482417d1ca9f32cfe756e5b612b9f0746b9350f0c246c7bd1895f32a",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/8b2e502a482417d1ca9f32cfe756e5b612b9f0746b9350f0c246c7bd1895f32a.js",
    "file_size": 361
   },
   {
-   "file_name": "assets/webworkerAll-Cts3hg_Y.js",
-   "file_hash": "186353901c1ad6f51d5bd4dd674c894993ea46e3ba6d977d930d2f744ed18b9d",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/186353901c1ad6f51d5bd4dd674c894993ea46e3ba6d977d930d2f744ed18b9d.js",
+   "file_name": "assets/web-DsIp1uTn.js",
+   "file_hash": "82836a32d751c3193088025d4d9cd051cbb7ae2aa8fb1a3c7fbbfc8b4bf63597",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/82836a32d751c3193088025d4d9cd051cbb7ae2aa8fb1a3c7fbbfc8b4bf63597.js",
+   "file_size": 842
+  },
+  {
+   "file_name": "assets/web-EeGjRIsb.js",
+   "file_hash": "b7a9b6d0084d5bd5a5da7025ab8a04f1ce65d02d91a71abe0992a20f5b81db22",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/b7a9b6d0084d5bd5a5da7025ab8a04f1ce65d02d91a71abe0992a20f5b81db22.js",
+   "file_size": 2440
+  },
+  {
+   "file_name": "assets/webworkerAll-DF46feHs.js",
+   "file_hash": "60178cdd22a20f48cd0cb9cd92dc46ca7383652acd984052bf7ef605f2b15a58",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/60178cdd22a20f48cd0cb9cd92dc46ca7383652acd984052bf7ef605f2b15a58.js",
    "file_size": 11230
   },
   {
@@ -11197,6 +11641,30 @@
    "file_hash": "b9a35562845aae3a19e141db9438aa9c7f450cbf8f6b630cf66727edb7e48499",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-4.8.0-a/b9a35562845aae3a19e141db9438aa9c7f450cbf8f6b630cf66727edb7e48499.webp",
    "file_size": 68782
+  },
+  {
+   "file_name": "assets/wharf_boss-DAz1Bgl9.webp",
+   "file_hash": "023b5847985afa9afaa660a97a9041d805d32e3ba7d2669fba3481591192a7a7",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/023b5847985afa9afaa660a97a9041d805d32e3ba7d2669fba3481591192a7a7.webp",
+   "file_size": 12590
+  },
+  {
+   "file_name": "assets/wharf_boss_portrait-CJTsN5Cd.webp",
+   "file_hash": "5173ab3bba06c87d2c1f41bf06583b717a670b48ea7536b691e956ca81e8983b",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/5173ab3bba06c87d2c1f41bf06583b717a670b48ea7536b691e956ca81e8983b.webp",
+   "file_size": 5576
+  },
+  {
+   "file_name": "assets/wharf_tough-8GsWQ4sf.webp",
+   "file_hash": "16b84c6691d3d9d7c8d2ee4a30e4a6f6cbb19bc9d99ecd3d68ab7e2b81d31511",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/16b84c6691d3d9d7c8d2ee4a30e4a6f6cbb19bc9d99ecd3d68ab7e2b81d31511.webp",
+   "file_size": 13074
+  },
+  {
+   "file_name": "assets/wharf_tough_portrait-BjohFNjY.webp",
+   "file_hash": "5dcb4348830daf4f5b3beeaa1c00d4d60864d6feb575fe7c90e80c7da713304e",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/5dcb4348830daf4f5b3beeaa1c00d4d60864d6feb575fe7c90e80c7da713304e.webp",
+   "file_size": 5994
   },
   {
    "file_name": "assets/whisper_lake-D1mN441e.webp",
@@ -11554,8 +12022,8 @@
   },
   {
    "file_name": "index.html",
-   "file_hash": "a76e8597732a55b68ee83736a6875111f6ec6aea42a3d38445b31f644db7c6b6",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.3.0-a/a76e8597732a55b68ee83736a6875111f6ec6aea42a3d38445b31f644db7c6b6.html",
+   "file_hash": "25c46414db94391e14c1dfc18fdc5e6bbcc83504d16484e99c020a22ee9d78a8",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.4.0-a/25c46414db94391e14c1dfc18fdc5e6bbcc83504d16484e99c020a22ee9d78a8.html",
    "file_size": 479
   },
   {
