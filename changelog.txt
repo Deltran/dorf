@@ -1,3 +1,10 @@
+5.5.0
+- New banner: Bowl Night, all of December. Hatherby comes up the downs to ask Bramleigh for six winters back
+- New 5★ hero: Milcah Hayward, the Ox-bearer, a Frost Bard who Challenges monsters to come at her, with her ox skull Plenty and six Hero Tales
+- New 4★ hero: Jory Hollin, the Orchard-singer, the first Frost Druid: the more Frost on a monster, the further his healing songs reach
+- New 4★ hero: Ezra Thew, the Bowl-bearer, the first Holy Knight: he takes a share of the party's hits and pours what he loses back out as healing
+- The Codex's banner calendar has December filled in
+
 5.4.0
 - The Tidewall Ruins are rebuilt as a busy merfolk city under the sea. When the Wall's shield-bearer falls, the next in line takes up the shield, and when nobody is left to carry it the last of them goes feral. At the Sealed Gate, the guards behind a raised shield shrug off area hits. Ione's stall now sells tomes and sea food
 - The Outer Currents are rebuilt with eleven fights. Trained sharks go for whoever is Bleeding, their own side included, though never another of their own kind, and Current Mages turn a wounded ally's blood onto your heroes. Someone waits behind the shark pens
