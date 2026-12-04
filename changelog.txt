@@ -1,3 +1,14 @@
+5.6.0
+- New banner: Coal Night, December 8 to 22. The old man's sleigh is stuck fast in a drift, so his companion goes round the doors alone, leaving coal
+- New 5★ hero: Old Clinker, a Frost Berserker who stuffs a monster into his basket, then throws it at another
+- New 4★ hero: Absalom, a Holy Mage who Names a monster and raises a Hue and Cry, so the whole party strikes it
+- New 3★ hero: Barnaby Shute, a Fire Ranger with a sack of coal, who hits burning monsters hardest
+- Each of them comes with six Hero Tales
+- Frost shows on monsters: ice climbs them stack by stack, five stacks freeze them solid, and a shatter cracks it off
+- Companions land their blows at the end of their lunge. Plenty rests bigger in Milcah's corner, and his Breath says why he picked his target
+- The Finale's chord is a harder, brighter strum
+- Fixes: a Ranger who ends a wave without Focus starts the next wave with it again; a companion no longer moves at an empty field after a wave's last kill; a companion stays on screen beside a hero in any seat; a hidden area counts toward a region's progress only once it's revealed
+
 5.5.1
 - Jory Hollin and Ezra Thew get their Hero Tales, six each
 
