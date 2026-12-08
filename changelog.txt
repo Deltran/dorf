@@ -1,3 +1,7 @@
+5.6.1
+- Shasha has a new look: a new sprite, new battle poses, a new seat at the tavern, and both her paintings redone
+- From December 8, a sign on Home shows what's coming to the downs this December
+
 5.6.0
 - New banner: Coal Night, December 8 to 22. The old man's sleigh is stuck fast in a drift, so his companion goes round the doors alone, leaving coal
 - New 5★ hero: Old Clinker, a Frost Berserker who stuffs a monster into his basket, then throws it at another
