@@ -1,3 +1,8 @@
+5.7.1
+- Penfold, Avice and Thurstan get their full battle art: attack, hit and casting poses, idle animations and attack animations, and their own seats at the tavern
+- Fellgarth's shop sells two costumes, Shasha's Evergreen and Soot Nan's Winter Shawl, at 150 Tapers each, and Fellgarth's fights pay more Tapers to cover them. Wear one from the hanger on the hero's painting
+- In story scenes, whoever is talking stands at full size, and the first person on stage fades in instead of popping up
+
 5.7.0
 - New season: Fellgarth, December 19 to January 6. Down in the valley the lights are going out, one farm at a time, and one hearth is still burning at the bottom of the lane. Nine fights and three story stops through the snow, and Hard mode once the last fight is won
 - The cold brings a herd down the lane with it: beasts that eat your fire, shield their hurt, and go for whoever lit the last one. Something waits at the hearth
