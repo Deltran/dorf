@@ -1,3 +1,9 @@
+5.7.0
+- New season: Fellgarth, December 19 to January 6. Down in the valley the lights are going out, one farm at a time, and one hearth is still burning at the bottom of the lane. Nine fights and three story stops through the snow, and Hard mode once the last fight is won
+- The cold brings a herd down the lane with it: beasts that eat your fire, shield their hurt, and go for whoever lit the last one. Something waits at the hearth
+- Three heroes to earn on the way down: Penfold, a 3★ Shadow Druid who hides the party in the dark under the snow; Avice, a 4★ Nature Paladin with a Taunt that never runs out; and Thurstan, a 5★ Fire Berserker whose fire waits under anyone else's and comes back, and who takes Rage from the embers where burning monsters fell
+- Fellgarth's fights pay Tapers, spent in its shop on more of its heroes, tomes and the Blacksmith's ingots
+
 5.6.1
 - Shasha has a new look: a new sprite, new battle poses, a new seat at the tavern, and both her paintings redone
 - From December 8, a sign on Home shows what's coming to the downs this December
