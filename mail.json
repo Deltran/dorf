@@ -39,6 +39,17 @@
       "rewards": {
         "items": [{ "itemId": "gacha_ticket_ten", "count": 1 }]
       }
+    },
+    {
+      "id": "thank-you-ten-pull-2026-12-26",
+      "title": "Thank You for This Year",
+      "note": "Thank you for playing Dorf this year. Here's a ten-pull, on us. See you in January.",
+      "signedBy": "Lantern Rot",
+      "from": "2026-12-26",
+      "until": "2027-01-31",
+      "rewards": {
+        "items": [{ "itemId": "gacha_ticket_ten", "count": 1 }]
+      }
     }
   ]
 }
