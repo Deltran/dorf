@@ -50,6 +50,17 @@
       "rewards": {
         "items": [{ "itemId": "gacha_ticket_ten", "count": 1 }]
       }
+    },
+    {
+      "id": "new-year-ten-pull-2027-01-01",
+      "title": "Happy New Year",
+      "note": "The first pulls of the year are on us. Here's a ten-pull. Thank you for playing.",
+      "signedBy": "Lantern Rot",
+      "from": "2027-01-01",
+      "until": "2027-01-31",
+      "rewards": {
+        "items": [{ "itemId": "gacha_ticket_ten", "count": 1 }]
+      }
     }
   ]
 }
