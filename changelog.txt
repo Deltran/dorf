@@ -1,3 +1,12 @@
+5.8.0
+- New 3★ hero: Isidore Rest, a Shadow Mage who plays for the enemy's last hour. He Withers the whole enemy side, hits debuffed enemies harder, and gets Mana back when his allies land debuffs. He joins January's Musical Mayhem banner, with six Hero Tales
+- Every fight's first win now pays 200 gems, in Normal and Hard, and so does the first win over each Genus Loci. If you've already won fights that paid less, a letter in your mailbox pays you the difference
+- Skills are much quicker to read. About 400 of them have shorter text, and one clear panel shows the cost, the target, and every effect with its size and turns. It's the same in battle, on the hero's page and in the Compendium, and arena opponents have it too
+- Buffs that heroes put on themselves now last as long as the skill says. About 40 skills had been running a turn short. Arena opponents get the extra turn too
+- Hard mode's battle music plays for more than two and a half minutes before it repeats
+- From January 1, a sign on Home shows what's coming in the middle of the month
+- Fixes: a Knight's skill page now shows what his effects do at the Valor he has
+
 5.7.1
 - Penfold, Avice and Thurstan get their full battle art: attack, hit and casting poses, idle animations and attack animations, and their own seats at the tavern
 - Fellgarth's shop sells two costumes, Shasha's Evergreen and Soot Nan's Winter Shawl, at 150 Tapers each, and Fellgarth's fights pay more Tapers to cover them. Wear one from the hanger on the hero's painting
