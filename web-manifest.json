@@ -1,13 +1,7 @@
 {
- "version": "5.8.0",
+ "version": "5.8.1",
  "nativeVersion": 5,
  "files": [
-  {
-   "file_name": "assets/AnglersLedger-DCmSva8O.js",
-   "file_hash": "78521331ca689734c625f270293d12cbc757a4f18bff1f512b824eb3525b5dde",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/78521331ca689734c625f270293d12cbc757a4f18bff1f512b824eb3525b5dde.js",
-   "file_size": 11538
-  },
   {
    "file_name": "assets/AnglersLedger-Jq9uuZlu.css",
    "file_hash": "e1f04b00c54944dd1523c05f17754a71abfa150e2a6562d75e35732673a60227",
@@ -15,10 +9,10 @@
    "file_size": 11618
   },
   {
-   "file_name": "assets/ArmWrestlingGame-C5u-Uk-T.js",
-   "file_hash": "023c980a1b72217a69288b427e62eb75c6c8772bfe8122a6834090be9be6931b",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/023c980a1b72217a69288b427e62eb75c6c8772bfe8122a6834090be9be6931b.js",
-   "file_size": 23349
+   "file_name": "assets/AnglersLedger-T-Y3K_e8.js",
+   "file_hash": "6d890fdf5952c5ac9cfd95416ef114f47492060655b4ca01ebf1165f9c1bc7f8",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/6d890fdf5952c5ac9cfd95416ef114f47492060655b4ca01ebf1165f9c1bc7f8.js",
+   "file_size": 11538
   },
   {
    "file_name": "assets/ArmWrestlingGame-CZsQUlak.css",
@@ -27,33 +21,39 @@
    "file_size": 15423
   },
   {
+   "file_name": "assets/ArmWrestlingGame-CazrC48b.js",
+   "file_hash": "37c8dc70d28b1c8a8608316112cf66468773c02572116677dcb9ba44e9ffeb4d",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/37c8dc70d28b1c8a8608316112cf66468773c02572116677dcb9ba44e9ffeb4d.js",
+   "file_size": 23349
+  },
+  {
    "file_name": "assets/ArmWrestlingUpgrades-B7eHCL-N.css",
    "file_hash": "7e542b1870015cfc10fdab7dce989d82fc086587a61c35b88c99d21ac0b03cf3",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/7e542b1870015cfc10fdab7dce989d82fc086587a61c35b88c99d21ac0b03cf3.css",
    "file_size": 2786
   },
   {
-   "file_name": "assets/ArmWrestlingUpgrades-DMsENb_j.js",
-   "file_hash": "3b9aedd97147d78907d252052ed0d7708bfe1ab90cb1e322b3212879432daa21",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/3b9aedd97147d78907d252052ed0d7708bfe1ab90cb1e322b3212879432daa21.js",
+   "file_name": "assets/ArmWrestlingUpgrades-BUwqqHBc.js",
+   "file_hash": "fea55fa0120d37b6909692b98683082b6f745d00a8689986b5c5d166fbc2f7b2",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/fea55fa0120d37b6909692b98683082b6f745d00a8689986b5c5d166fbc2f7b2.js",
    "file_size": 2976
   },
   {
-   "file_name": "assets/BitmapFont-oqD7rL4v.js",
-   "file_hash": "c7c7f6bcba89d450c2d33038192fb393b1141260581efbf912024b9d7ce1638a",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/c7c7f6bcba89d450c2d33038192fb393b1141260581efbf912024b9d7ce1638a.js",
+   "file_name": "assets/BitmapFont-qngZMK_B.js",
+   "file_hash": "123f568e4acd7725cc458306b630bf6c514401cfbb0cc6ff6a3a02bbea0089ed",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/123f568e4acd7725cc458306b630bf6c514401cfbb0cc6ff6a3a02bbea0089ed.js",
    "file_size": 12055
   },
   {
-   "file_name": "assets/BufferResource-D1TGQzgS.js",
-   "file_hash": "6e6693e384482f7bee2538bad5a262d609f48366d93ae06fa06372253659e9c2",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/6e6693e384482f7bee2538bad5a262d609f48366d93ae06fa06372253659e9c2.js",
+   "file_name": "assets/BufferResource-CztGHWL4.js",
+   "file_hash": "519632602f6d7d84e90e688db316fb7ef182e2f028d66fe6bb62849bead880d4",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/519632602f6d7d84e90e688db316fb7ef182e2f028d66fe6bb62849bead880d4.js",
    "file_size": 10619
   },
   {
-   "file_name": "assets/CanvasRenderer-BTkRrsGd.js",
-   "file_hash": "6ce0d45b548d4edfa368b8172d37bf3c996a6e1b971753aecddb72d1d3566f4d",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/6ce0d45b548d4edfa368b8172d37bf3c996a6e1b971753aecddb72d1d3566f4d.js",
+   "file_name": "assets/CanvasRenderer-CZRk6zPl.js",
+   "file_hash": "f1660e8f1d58d8260ee9aba1e93abf6d5a893ba92028eb9d7a360f486afbc2f2",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/f1660e8f1d58d8260ee9aba1e93abf6d5a893ba92028eb9d7a360f486afbc2f2.js",
    "file_size": 22657
   },
   {
@@ -75,9 +75,9 @@
    "file_size": 23300
   },
   {
-   "file_name": "assets/CoinTossGame-DFLcPfa7.js",
-   "file_hash": "74d76fc9aa36588398913f3e36f90e37c31c64c238607423dd3a51fc2c40026e",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/74d76fc9aa36588398913f3e36f90e37c31c64c238607423dd3a51fc2c40026e.js",
+   "file_name": "assets/CoinTossGame-DHc-aEcX.js",
+   "file_hash": "0d5f25d5e2c9b64cc0f55057395daa2161b400451a6509e4885a00ba94c1829b",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/0d5f25d5e2c9b64cc0f55057395daa2161b400451a6509e4885a00ba94c1829b.js",
    "file_size": 23602
   },
   {
@@ -87,10 +87,16 @@
    "file_size": 2948
   },
   {
-   "file_name": "assets/CoinTossUpgrades-CDYDRbQS.js",
-   "file_hash": "016bf39bd29abd3cdc3bfd8221e25c51cdaaae29371070aa91de92e8855b0f48",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/016bf39bd29abd3cdc3bfd8221e25c51cdaaae29371070aa91de92e8855b0f48.js",
+   "file_name": "assets/CoinTossUpgrades-DTeBfT9S.js",
+   "file_hash": "df0aa8a53634c3ff87b9d39a4e7b87dc7655e29e3a8897f2c960cdbd68ee1705",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/df0aa8a53634c3ff87b9d39a4e7b87dc7655e29e3a8897f2c960cdbd68ee1705.js",
    "file_size": 12138
+  },
+  {
+   "file_name": "assets/FishingGame-C7GdaEw0.js",
+   "file_hash": "c8bf91694b713f317356c956b6b4e7aa5467151b7a8be6ed83a93a328fa93e58",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/c8bf91694b713f317356c956b6b4e7aa5467151b7a8be6ed83a93a328fa93e58.js",
+   "file_size": 41366
   },
   {
    "file_name": "assets/FishingGame-D3-veyst.css",
@@ -99,21 +105,15 @@
    "file_size": 14641
   },
   {
-   "file_name": "assets/FishingGame-DsPeM2ts.js",
-   "file_hash": "d2ae022073b1df96fb8c0eaffd81a9179327782230494c2ae83d4d72873d8a95",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/d2ae022073b1df96fb8c0eaffd81a9179327782230494c2ae83d4d72873d8a95.js",
-   "file_size": 41366
-  },
-  {
    "file_name": "assets/FishingTackleBox-BG3gdTcO.css",
    "file_hash": "9e2e47e2bb399ac7700b5fb7611c82c2dddd6fa09f4cd3dba69c707ddf47d9d1",
    "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.0.0-a/9e2e47e2bb399ac7700b5fb7611c82c2dddd6fa09f4cd3dba69c707ddf47d9d1.css",
    "file_size": 4796
   },
   {
-   "file_name": "assets/FishingTackleBox-CAo53Kuq.js",
-   "file_hash": "a41b7adfbfcd2b714d128dbed359771a524375d10399fbc43edda72242f410b7",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/a41b7adfbfcd2b714d128dbed359771a524375d10399fbc43edda72242f410b7.js",
+   "file_name": "assets/FishingTackleBox-CmXuVGFf.js",
+   "file_hash": "8284ca3f06bff1ca358f5662d1075ba5bb5f7e4ad35df359c320d4788897c108",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/8284ca3f06bff1ca358f5662d1075ba5bb5f7e4ad35df359c320d4788897c108.js",
    "file_size": 7121
   },
   {
@@ -123,9 +123,9 @@
    "file_size": 525
   },
   {
-   "file_name": "assets/GameHelpButton-Ckr24x63.js",
-   "file_hash": "373d131f10dbc3fc21aca87aa80fc9bbb91065bdaff9f9925b460a6226c1bdea",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/373d131f10dbc3fc21aca87aa80fc9bbb91065bdaff9f9925b460a6226c1bdea.js",
+   "file_name": "assets/GameHelpButton-Bd6BQlMb.js",
+   "file_hash": "bf7a792febcbe654894c099d709e1051c64f1800771c87d2cd0928850f28ea8c",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/bf7a792febcbe654894c099d709e1051c64f1800771c87d2cd0928850f28ea8c.js",
    "file_size": 458
   },
   {
@@ -135,21 +135,21 @@
    "file_size": 276932
   },
   {
-   "file_name": "assets/RenderTargetSystem-BRvvDEvA.js",
-   "file_hash": "e58b19b48e58d476535951b52ae56b4b0d298b6db637dbf7cfce187aa6350b41",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/e58b19b48e58d476535951b52ae56b4b0d298b6db637dbf7cfce187aa6350b41.js",
+   "file_name": "assets/RenderTargetSystem-L6KgwG_8.js",
+   "file_hash": "1603dfb2ae2aa28ef6b689eafcbdda074b49dca30be1df903c223bfdf8d92cb0",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/1603dfb2ae2aa28ef6b689eafcbdda074b49dca30be1df903c223bfdf8d92cb0.js",
    "file_size": 45597
   },
   {
-   "file_name": "assets/WebGLRenderer-DvmHFhuV.js",
-   "file_hash": "1b2d116819753b6854cb79440e05c6805bce3e617906e4e39d06470c7b4edc54",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/1b2d116819753b6854cb79440e05c6805bce3e617906e4e39d06470c7b4edc54.js",
+   "file_name": "assets/WebGLRenderer-CJE_4uJK.js",
+   "file_hash": "9c3da41446890fa8f2a8f38cf1dcde918d2df4539edcfb3b544ed66c30c42c4b",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/9c3da41446890fa8f2a8f38cf1dcde918d2df4539edcfb3b544ed66c30c42c4b.js",
    "file_size": 68405
   },
   {
-   "file_name": "assets/WebGPURenderer-V2o4CKpF.js",
-   "file_hash": "fe0361d2fa1cb18098fc4102849278b7e7396118f8d67e8bad07e1e35819973d",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/fe0361d2fa1cb18098fc4102849278b7e7396118f8d67e8bad07e1e35819973d.js",
+   "file_name": "assets/WebGPURenderer-DGQudHgk.js",
+   "file_hash": "a7420b0308e5ce4ba14bbe41432c0b1aafffa147394aaef095b900d633e69fb2",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/a7420b0308e5ce4ba14bbe41432c0b1aafffa147394aaef095b900d633e69fb2.js",
    "file_size": 38190
   },
   {
@@ -1617,9 +1617,9 @@
    "file_size": 5212
   },
   {
-   "file_name": "assets/browserAll-Bgje8p41.js",
-   "file_hash": "f3aaa905f9e488ee896d67defddbb4f923473dabd37364623699002cac20275b",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/f3aaa905f9e488ee896d67defddbb4f923473dabd37364623699002cac20275b.js",
+   "file_name": "assets/browserAll-VNjKhaSr.js",
+   "file_hash": "ab287a7acaa552c6c86c072de1de2008943ed0133eb3d07d7345440a6a3c724c",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/ab287a7acaa552c6c86c072de1de2008943ed0133eb3d07d7345440a6a3c724c.js",
    "file_size": 41284
   },
   {
@@ -6171,28 +6171,28 @@
    "file_size": 41469
   },
   {
-   "file_name": "assets/index-CbJOEDrl.js",
-   "file_hash": "61606ee20d687bb8f5ddfe2922ed2d1a2812a822366ee42e64d5a99500cc0b50",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/61606ee20d687bb8f5ddfe2922ed2d1a2812a822366ee42e64d5a99500cc0b50.js",
-   "file_size": 5944104
+   "file_name": "assets/index-BJCGvVlm.css",
+   "file_hash": "2bb7db3b9e169e562dcc53341a601b62d7af56228bd41c6b65d045459572d3ef",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/2bb7db3b9e169e562dcc53341a601b62d7af56228bd41c6b65d045459572d3ef.css",
+   "file_size": 827110
   },
   {
-   "file_name": "assets/index-DA6k-IzV.js",
-   "file_hash": "e46285b3c4174070b4a6e9cfdeb33e04f5c1f9e38f215f9f97d0427dc9cea0e8",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/e46285b3c4174070b4a6e9cfdeb33e04f5c1f9e38f215f9f97d0427dc9cea0e8.js",
+   "file_name": "assets/index-CnOXoWjR.js",
+   "file_hash": "6e8a5bd9f78ddbc56c28e0bccecb7756b0e7240d100ccb2913a26c0703e17a89",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/6e8a5bd9f78ddbc56c28e0bccecb7756b0e7240d100ccb2913a26c0703e17a89.js",
    "file_size": 333
   },
   {
-   "file_name": "assets/index-DT-4q8fP.js",
-   "file_hash": "1e272cb2ad40970c2a5ce7a4469b4b82eb4b7e8045884d1948a84af9faeb5659",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/1e272cb2ad40970c2a5ce7a4469b4b82eb4b7e8045884d1948a84af9faeb5659.js",
+   "file_name": "assets/index-Cs3KkZ5U.js",
+   "file_hash": "531589cdeadf8345c0b1f8e4638dd91c038b980a3f5ca8652dd6eae663e1a20d",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/531589cdeadf8345c0b1f8e4638dd91c038b980a3f5ca8652dd6eae663e1a20d.js",
    "file_size": 1408
   },
   {
-   "file_name": "assets/index-Z-oXAK8r.css",
-   "file_hash": "7a32d0b43364769b4a6f1c63a143253ed40c3e99b65fcff4d77fee00e8e479cc",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/7a32d0b43364769b4a6f1c63a143253ed40c3e99b65fcff4d77fee00e8e479cc.css",
-   "file_size": 827857
+   "file_name": "assets/index-CtyEZumo.js",
+   "file_hash": "43e62b7b949f461fb37dcd15110ca54f867af3f50d80991fdcd7342a28270b49",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/43e62b7b949f461fb37dcd15110ca54f867af3f50d80991fdcd7342a28270b49.js",
+   "file_size": 5970725
   },
   {
    "file_name": "assets/ink_specter-Rek0V5rY.webp",
@@ -12447,33 +12447,33 @@
    "file_size": 13484
   },
   {
-   "file_name": "assets/web-BWyjbXd8.js",
-   "file_hash": "a81e07353cf0c5f66f7cc6f861bd4ecfafca5a96d5e8fdf7881041c1dea22ec1",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/a81e07353cf0c5f66f7cc6f861bd4ecfafca5a96d5e8fdf7881041c1dea22ec1.js",
-   "file_size": 2440
-  },
-  {
-   "file_name": "assets/web-C4liesEG.js",
-   "file_hash": "4753546ee4fa76f987989631bde9420e6e325a82b4b86cfa570dd83ffd14876e",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/4753546ee4fa76f987989631bde9420e6e325a82b4b86cfa570dd83ffd14876e.js",
-   "file_size": 361
-  },
-  {
-   "file_name": "assets/web-GHUjOBq0.js",
-   "file_hash": "69cfcb61272c27e7dbba4f502c51968d536e3a383acd8c7db43149783d1afb71",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/69cfcb61272c27e7dbba4f502c51968d536e3a383acd8c7db43149783d1afb71.js",
-   "file_size": 842
-  },
-  {
-   "file_name": "assets/web-IBrIoAFy.js",
-   "file_hash": "f29a54fd535b3545695a5583213fb8704fd58f73226d27a17efa61dbbdf916c5",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/f29a54fd535b3545695a5583213fb8704fd58f73226d27a17efa61dbbdf916c5.js",
+   "file_name": "assets/web-BgSzq9kE.js",
+   "file_hash": "2a3fc85a8cf84ad54ba74e8e2b932b32c821143cf5ababf323ed17aa445f92a0",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/2a3fc85a8cf84ad54ba74e8e2b932b32c821143cf5ababf323ed17aa445f92a0.js",
    "file_size": 8717
   },
   {
-   "file_name": "assets/webworkerAll-BEgnngzb.js",
-   "file_hash": "2bdf3f5673a46883fc5d79771f804bef20adce8dcb5b1ba2aa7d79bd78362290",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/2bdf3f5673a46883fc5d79771f804bef20adce8dcb5b1ba2aa7d79bd78362290.js",
+   "file_name": "assets/web-C0S7eerU.js",
+   "file_hash": "5d6977f89c49d223cf0851bd8cbb5c14c66c7ff34b053b2e920a90dee6fcf4ca",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/5d6977f89c49d223cf0851bd8cbb5c14c66c7ff34b053b2e920a90dee6fcf4ca.js",
+   "file_size": 2440
+  },
+  {
+   "file_name": "assets/web-DuAFtp5t.js",
+   "file_hash": "34b8ce89823116b3bdf7ab6b5d8892ea4f677f779f1a5ab09faf5f990483f75d",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/34b8ce89823116b3bdf7ab6b5d8892ea4f677f779f1a5ab09faf5f990483f75d.js",
+   "file_size": 842
+  },
+  {
+   "file_name": "assets/web-Q4GvZCmO.js",
+   "file_hash": "09d86e116f27778bbc2bc9c14ee719e2f62dbf577dc23d2a029c77cb22f6cad7",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/09d86e116f27778bbc2bc9c14ee719e2f62dbf577dc23d2a029c77cb22f6cad7.js",
+   "file_size": 361
+  },
+  {
+   "file_name": "assets/webworkerAll-CyS9b2_T.js",
+   "file_hash": "a0e65292b3ec51c918615f49ee2b9734849d417d871f33932907e5153b4bd713",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/a0e65292b3ec51c918615f49ee2b9734849d417d871f33932907e5153b4bd713.js",
    "file_size": 11230
   },
   {
@@ -12862,8 +12862,8 @@
   },
   {
    "file_name": "index.html",
-   "file_hash": "5c2abaf8171ab34b873d81d393bd6ee316637e52fd44a55d081a6aa05e7b8eec",
-   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.0-a/5c2abaf8171ab34b873d81d393bd6ee316637e52fd44a55d081a6aa05e7b8eec.html",
+   "file_hash": "4382aaa391f47b6f97d34bc86b601ff9f578b8d8b0aa2778e82e8c1a31c6009b",
+   "download_url": "https://github.com/Deltran/dorf/releases/download/web-5.8.1-a/4382aaa391f47b6f97d34bc86b601ff9f578b8d8b0aa2778e82e8c1a31c6009b.html",
    "file_size": 479
   },
   {

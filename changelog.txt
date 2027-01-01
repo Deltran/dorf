@@ -1,3 +1,11 @@
+5.8.1
+- Cacophon and Chroma, the bards of January's Musical Mayhem banner, get new descriptions, new lines in battle, at the tavern and when they level up, and six Hero Tales each
+- The gear in a fight now opens fuller settings: volumes, Font Size, Reduce Motion and Reduce Transitions. The fight waits while they're open
+- Quit Fight: leave a fight you don't want to finish. It counts as a loss, and it asks first. In the Maw and Forlorn Hope it tells you what your run has earned
+- Font Size now changes the size of text all through the game
+- Battle Speed and Skip Victory Animations are gone from Settings, because they didn't do anything
+- Fixes: losing the very first fight and tapping Try Again no longer says you won
+
 5.8.0
 - New 3★ hero: Isidore Rest, a Shadow Mage who plays for the enemy's last hour. He Withers the whole enemy side, hits debuffed enemies harder, and gets Mana back when his allies land debuffs. He joins January's Musical Mayhem banner, with six Hero Tales
 - Every fight's first win now pays 200 gems, in Normal and Hard, and so does the first win over each Genus Loci. If you've already won fights that paid less, a letter in your mailbox pays you the difference
